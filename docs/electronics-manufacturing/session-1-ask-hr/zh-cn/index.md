@@ -1,17 +1,20 @@
 ---
 layout: default
 title: Session 1 - Ask HR（简体中文）
+lang: zh-Hans
 ---
 
 # Session 1 - Ask HR（简体中文）
 
-[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
+[English](../en/index.md) \| [繁體中文](../zh-tw/index.md) \| **简体中文**
+
+[← 返回电子制造业 Labs](../../zh-cn/index.md)
 
 ## 关于本实验
 
 你将在 **Tailwind Traders**（一家虚构的全球电子制造／EMS-ODM 公司）中完成本实验。
 
-> Tailwind Traders 是虚构公司。请先阅读[电子制造业场景](../../index.md)。
+> Tailwind Traders 是虚构公司。请先阅读[电子制造业场景](../../zh-cn/index.md)。
 
 你会先用自然语言创建 **Ask HR**，让它根据员工指南回答假期、班次、福利与 Peak Shipment Week 限制问题；再添加一个可复用 **skill**，预检并起草固定格式的休假申请。
 

@@ -1,54 +1,64 @@
 ---
 title: Tailwind Traders Electronics Manufacturing Labs
+lang: en
 ---
 
 # Tailwind Traders Electronics Manufacturing Labs
 
-[← 返回 MS-4019 Lab 首頁](../index.md)
+**English** \| [繁體中文](zh-tw/index.md) \| [简体中文](zh-cn/index.md)
 
-歡迎使用 **Tailwind Traders Electronics Manufacturing Labs**。這組 Lab 以一家全球電子製造／EMS-ODM 公司為背景，使用 Microsoft 365 Copilot 中的 Agent Builder 建立可回答人資問題、分析產線數據與產出固定格式快報的智慧體；不需要撰寫程式。
+[← Back to the MS-4019 Lab hub](../index.md)
 
-## Lab 情境
+Welcome to **Tailwind Traders Electronics Manufacturing Labs**. This track uses a fictional global electronics manufacturing and EMS-ODM company. First, use the five M02 prebuilt agents in Microsoft 365 Copilot to analyze suppliers, research ramp readiness, improve prompts, stress-test proposals, and refine communications. Then use Agent Builder to build agents that answer HR questions, analyze line-performance data, and produce a fixed-format daily report. No coding is required.
 
-Tailwind Traders 在桃園、新竹、高雄與檳城設有 4 座 Final Assembly and Test（FATP）工廠，並有一個總部與研發中心。每年 10 月 15–21 日是 **Peak Shipment Week**，10 月 12–14 日則為換線與備料期。
+## Lab scenario
 
-這個旺季期間，產線、供應鏈、品質工程、工業工程、人資與營運分析團隊會同時需要：
+Tailwind Traders operates four Final Assembly and Test (FATP) plants in Taoyuan, Hsinchu, Kaohsiung, and Penang, plus a headquarters and R&D center. Every year, 15–21 October is **Peak Shipment Week**, with line changeover and material preparation on 12–14 October.
 
-- 一致且可追溯的人資政策回答
-- 正確判讀 2,800 筆日夜班量產資料
-- 相同格式的每日產線快報
-- 明確區分「分析一次」與「可重複使用的業務規則」
+During this peak period, production, supply chain, quality engineering, industrial engineering, HR, and operations-analysis teams need:
+
+- Consistent, traceable answers to HR policy questions
+- Correct interpretation of 2,800 day- and night-shift production records
+- Daily line flash reports in the same format
+- A clear distinction between "analyze once" and "reusable business rules"
 
 > [!IMPORTANT]
-> Tailwind Traders 與所有工廠、人物、政策、產品、日期與數字皆為虛構，僅供訓練使用。
+> Tailwind Traders and all plants, people, policies, products, dates, and figures are fictional and created only for training.
 
-## Language
+## Session 0 - Prebuilt Agents
 
-| [English](en/index.md) | [简体中文](zh-cn/index.md) | [繁體中文](zh-tw/index.md) |
+| Agent | Electronics Manufacturing scenario | Lab |
 |---|---|---|
+| Analyst | Analyze 360 Q3 IQC and OTD audits across four FATP plants and ten suppliers | [Open](session-0-analyst/en/index.md) |
+| Researcher | Build a cited readiness brief for AI-server and automotive-electronics ramp-up, supplier risk, and public trends | [Open](session-0-researcher/en/index.md) |
+| Prompt Coach | Turn night-shift handoff and supplier issues into actionable, testable prompts | [Open](session-0-prompt-coach/en/index.md) |
+| Idea Coach | Stress-test an AOI and rapid-changeover pilot for TW-C2 and MY-P4 | [Open](session-0-idea-coach/en/index.md) |
+| Writing Coach | Rewrite a Tier-1 customer schedule notice and a cross-plant changeover memo | [Open](session-0-writing-coach/en/index.md) |
 
 ## Session 1 - Agent Builder
 
 ### Ask HR
 
-- [Open the lab](session-1-ask-hr/index.md)
-- 建立只依《員工請假與福利指南》回答的人資智慧體。
-- 新增 Leave request drafter skill，預檢通知期、輪班與 Peak Shipment 請假限制。
+- [Open the lab](session-1-ask-hr/en/index.md)
+- Build an HR agent that answers only from the Employee Leave & Benefits Guide.
+- Add a leave-request-drafter skill to pre-check notice periods, shift patterns, and Peak Shipment leave restrictions.
 
 ### Factory Performance Analyst
 
-- [Open the lab](session-1-factory-performance-analyst/index.md)
-- 分析包含 2,800 筆、50 個 SKU 的 7 日量產資料。
-- 比較內建 Analyst、自訂 Agent，以及 Agent + 固定格式 Skill。
+- [Open the lab](session-1-factory-performance-analyst/en/index.md)
+- Analyze seven days of production data containing 2,800 rows and 50 SKUs.
+- Compare the built-in Analyst, a custom agent, and an agent plus a fixed-format skill.
 
 ## Before you start
 
-| You need | Ask HR | Factory Performance Analyst |
-|---|:---:|:---:|
-| 可存取 Microsoft 365 Copilot Chat 的工作帳號 | ✅ | ✅ |
-| 支援嵌入式 PDF／Excel 知識的 **Microsoft 365 Copilot 授權**或 **Copilot Studio 隨用隨付（Copilot Credits）** | ✅ | ✅ |
-| 僅有免費 Copilot Chat、未啟用用量計費 | ❌ | ❌ |
-| Agent Builder 的 Agent／Skills 功能 | ✅ | ✅ |
-| Analyst agent（需 Microsoft 365 Copilot 授權，僅 Round 1） | – | ✅ |
-| Code Interpreter／資料分析能力 | – | ✅ |
-| 本 Lab 提供的 PDF、Excel 或 Skill ZIP | ✅ | ✅ |
+| You need | Session 0 - Prebuilt Agents | Ask HR | Factory Performance Analyst |
+|---|:---:|:---:|:---:|
+| A work account with access to Microsoft 365 Copilot Chat | ✅ | ✅ | ✅ |
+| Access to the required prebuilt agent (Analyst, Researcher, Prompt Coach, Idea Coach, or Writing Coach; availability depends on licensing, rollout, and admin policy) | ✅ | – | – |
+| Ability to upload or read offline the fictional Excel, PDF, and Word files supplied by the lab | ✅ | – | – |
+| A **Microsoft 365 Copilot license** or **Copilot Studio pay-as-you-go (Copilot Credits)** that supports embedded PDF and Excel knowledge | – | ✅ | ✅ |
+| Free Copilot Chat without metering | Session 0 fallback steps only, when they do not use Work sources | ❌ | ❌ |
+| Agent and Skills features in Agent Builder | – | ✅ | ✅ |
+| Built-in Analyst (requires Microsoft 365 Copilot) | Analyst lab | – | Round 1 |
+| Code Interpreter or data-analysis capability | Depends on the agent's capability | – | ✅ |
+| The files or Skill ZIP supplied by the lab | ✅ | ✅ | ✅ |

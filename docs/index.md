@@ -1,14 +1,17 @@
 ---
-title: MS-4019 自訂實作 Lab
+title: MS-4019 Custom Hands-On Labs
+lang: en
 ---
 
-# MS-4019 自訂實作 Lab
+# MS-4019 Custom Hands-On Labs
 
-以下 Lab 以虛構公司 **Tailwind Traders** 為背景，帶你使用 Microsoft 365 Copilot 的 Agent Builder，依據文件與資料建立可重複使用的智慧體。所有公司、人物、政策與數據均為培訓用途的虛構內容。
+**English** \| [繁體中文](zh-tw/index.md) \| [简体中文](zh-cn/index.md)
+
+These hands-on labs use **Tailwind Traders**, a fictional company, to help you practice with the five M02 prebuilt agents in Microsoft 365 Copilot, then build reusable agents with Agent Builder and Copilot Studio. The Retail and Electronics Manufacturing tracks have separate industry scenarios, data, and business contexts. All companies, people, policies, and data are fictional and created for training.
 
 | Retail | Electronics Manufacturing |
 |---|---|
-| **Agent Builder + Copilot Studio · 4 個 Lab · 英文／繁體中文／简体中文**<br>依 Kristen Chan 的 Agent-Retail 版本保存完整零售情境，涵蓋 Ask HR、銷售績效分析、請假預檢與門市問題通報。<br><br>[開啟 Retail Labs](retail/index.md) | **Agent Builder · 2 個 Lab · English／繁體中文／简体中文**<br>針對電子製造業建立 Ask HR 與 Factory Performance Analyst，並提供 2,800 筆量產績效資料、詳細 PDF 與可上傳的 Skill ZIP。<br><br>[開啟 Electronics Manufacturing Labs](electronics-manufacturing/index.md) |
+| **Prebuilt Agents + Agent Builder + Copilot Studio · 9 labs · English / 繁體中文 / 简体中文**<br>Session 0 includes Retail scenarios for Analyst, Researcher, Prompt Coach, Idea Coach, and Writing Coach. Sessions 1–2 continue the authorized Kristen Chan Agent-Retail content.<br><br>[Open the Retail labs](retail/index.md) | **Prebuilt Agents + Agent Builder · 7 labs · English / 繁體中文 / 简体中文**<br>Session 0 builds a complete M02 scenario around four FATP plants, supplier quality, and peak shipment readiness. Session 1 continues with Ask HR and Factory Performance Analyst.<br><br>[Open the Electronics Manufacturing labs](electronics-manufacturing/index.md) |
 
 > [!IMPORTANT]
-> Retail 與 Electronics Manufacturing Labs 需要可存取 Microsoft 365 Copilot 中 Agent Builder 的工作帳號。若要上傳 PDF／Excel 作為嵌入式知識，必須具備 **Microsoft 365 Copilot 附加元件授權**，或啟用 **Copilot Studio 隨用隨付（Copilot Credits）**；僅有免費 Copilot Chat 且未啟用用量計費並不足夠。Factory Performance Analyst 的 **Analyst** Round 1 另外需要 Microsoft 365 Copilot 授權。每個 Lab 的「開始前準備」列出了完整需求與替代方案。
+> The Session 0 prebuilt agents can use the fictional Excel, PDF, and Word files provided with these labs. Availability of Researcher, Analyst, and the other agents still depends on tenant licensing, admin activation, and feature rollout. Sessions 1–2 use Agent Builder and Copilot Studio. To upload PDF or Excel files as embedded knowledge, you need a **Microsoft 365 Copilot license** or enabled **Copilot Studio pay-as-you-go (Copilot Credits)**; free Copilot Chat without metering is not sufficient. Round 1 of both performance-analysis labs also requires the built-in **Analyst** and therefore a Microsoft 365 Copilot license. Each lab's **Before you start** section lists its requirements, data-isolation guidance, and fallback steps.

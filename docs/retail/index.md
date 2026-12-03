@@ -1,29 +1,36 @@
 ---
 title: Build Your Own Agents with Microsoft 365 Copilot
+lang: en
 ---
 
 # Build Your Own Agents with Microsoft 365 Copilot
+
+**English** \| [繁體中文](zh-tw/index.md) \| [简体中文](zh-cn/index.md)
 
 [← Back to MS-4019 lab hub](../index.md)
 
 Welcome! In these hands-on labs, you build AI agents for Tailwind Traders, a simulated health and beauty retailer.
 
 > [!NOTE]
-> This Retail track is copied from [kristenchan/Agent-Retail](https://github.com/kristenchan/Agent-Retail) at commit [`8ff3780634b7e776f39360eb6f8904806a47b842`](https://github.com/kristenchan/Agent-Retail/commit/8ff3780634b7e776f39360eb6f8904806a47b842). It is included in this repository with the source author's authorization. Internal Markdown links are normalized for GitHub and the future Jekyll site; binary lab assets remain byte-for-byte unchanged.
+> This Retail track's Session 1 and Session 2 content is copied from [kristenchan/Agent-Retail](https://github.com/kristenchan/Agent-Retail) at commit [`8ff3780634b7e776f39360eb6f8904806a47b842`](https://github.com/kristenchan/Agent-Retail/commit/8ff3780634b7e776f39360eb6f8904806a47b842). It is included in this repository with the source author's authorization. Internal Markdown links are normalized for GitHub and the future Jekyll site; the original Session 1 and Session 2 binary lab assets remain byte-for-byte unchanged.
+>
+> **Session 0 - Prebuilt Agents** is an original extension created in this repository for the MS-4019 M02 learning objectives. It uses separate Retail scenarios and newly generated assets; it does not replace or alter the authorized Session 1 and Session 2 content above.
 
+- **Session 0 - Prebuilt Agents:** Practice Analyst, Researcher, Prompt Coach, Idea Coach and Writing Coach with fictional Tailwind Traders Retail tasks.
 - **Session 1 - Agent Builder:** Build selected agents that answer questions and analyze data, and extend them with skills, without writing code.
 - **Session 2 - Copilot Studio:** Build process-driven agents that collect information, apply rules, and take action.
 
 ## Before you start
 
-| You need | Session 1 | Session 2 |
-|---|---|---|
-| A work account with access to Microsoft 365 Copilot Chat | ✅ | ✅ |
-| Access to **Agent Builder** in Microsoft 365 Copilot | ✅ | – |
-| Access to **Copilot Studio** and an environment you can build in (for example, a developer environment) | – | ✅ |
-| Download the required files listed in each lab page | ✅ | ✅ |
-| The built-in **Analyst** agent (requires a Microsoft 365 Copilot license) | Optional | – |
-| An Outlook mailbox (only for the optional email step) | – | Optional |
+| You need | Session 0 | Session 1 | Session 2 |
+|---|---|---|---|
+| A work account with access to Microsoft 365 Copilot Chat | ✅ | ✅ | ✅ |
+| Required prebuilt agent access (availability depends on license, rollout and admin policy) | ✅ | – | – |
+| Access to **Agent Builder** in Microsoft 365 Copilot | – | ✅ | – |
+| Access to **Copilot Studio** and an environment you can build in (for example, a developer environment) | – | – | ✅ |
+| Download the fictional files listed in each lab page | ✅ | ✅ | ✅ |
+| The built-in **Analyst** agent (requires a Microsoft 365 Copilot license) | Analyst lab | Optional | – |
+| An Outlook mailbox (only for the optional email step) | – | – | Optional |
 
 ---
 
@@ -65,14 +72,29 @@ That makes it the perfect place to see how AI agents can help.
 > [!IMPORTANT]
 > **Tailwind Traders** is a simulated company used for these labs. All policies, people, figures, and data are fictional and created for training only.
 
-Use the links in **Labs by session** to start immediately.  
-Each session page includes language options (English / 繁體中文 / 简体中文).
+Use the links in **Labs by session** to open the English lab directly.
+
+Each lab page has the language options immediately below its title.
 
 ## Labs by session
 
+### Session 0 - Prebuilt Agents
+
+| Agent | Retail scenario | Lab |
+|---|---|---|
+| Analyst | Analyze 360 Tailwind Rewards survey responses, pickup delays and channel satisfaction | [Open](session-0-analyst/en/index.md) |
+| Researcher | Build a cited Mega Sale omnichannel readiness brief from a fictional internal pack and external trend research | [Open](session-0-researcher/en/index.md) |
+| Prompt Coach | Turn vague store-operations requests into reusable, testable prompts | [Open](session-0-prompt-coach/en/index.md) |
+| Idea Coach | Stress-test a Platinum member pre-sale and two-hour pickup proposal | [Open](session-0-idea-coach/en/index.md) |
+| Writing Coach | Refine a store-manager notice and a Tailwind Rewards member preview | [Open](session-0-writing-coach/en/index.md) |
+
+Each Session 0 page includes fallback steps for tenants where an agent is unavailable.
+
+---
+
 ### Session 1 - Agent Builder (Ask HR)
 
-- [Go to lab](session-1-ask-hr/index.md)
+- [Go to lab](session-1-ask-hr/en/index.md)
 
 **Scenario**  
 HR spends about 20% of each day answering the same leave questions. The answers are in a long HR guide, and some rules depend on whether you work in a store or at head office. Employees also need help writing leave requests before they submit them in MyHR, the company's HR system.
@@ -98,7 +120,7 @@ Build Ask HR, an agent that answers leave and benefits questions from the HR gui
 
 ### Session 1 - Agent Builder (Sale Performance Analyst)
 
-- [Go to lab](session-1-sale-performance-analyst/index.md)
+- [Go to lab](session-1-sale-performance-analyst/en/index.md)
 
 **Scenario**  
 Every store's sales are recorded in one spreadsheet. A sales analyst spends about an hour every morning turning it into a sales summary for Management.
@@ -126,7 +148,7 @@ Microsoft 365 Copilot already has a built-in Analyst. In this lab, you analyze t
 
 ### Session 2 - Copilot Studio (Ask HR)
 
-- [Go to lab](session-2-ask-hr/index.md)
+- [Go to lab](session-2-ask-hr/en/index.md)
 
 **Scenario**  
 Employees still ask the same leave and benefits questions, and HR still spends significant time handling repeat requests. During Mega Sale Week, question volume increases and policy checks become more time-sensitive.
@@ -146,7 +168,7 @@ Build the Leave Pre-check flow in Copilot Studio so the agent can collect leave 
 
 ### Session 2 - Copilot Studio (Mega Sale Assistant)
 
-- [Go to lab](session-2-mega-sale-assistant/index.md)
+- [Go to lab](session-2-mega-sale-assistant/en/index.md)
 
 **Scenario**  
 The Store Operations team at head office answers about 50 questions a day from stores, by phone and Teams. The answers are spread across a playbook, a store guide and an FAQ, so people call or message head office and wait for a reply.
