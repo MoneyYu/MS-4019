@@ -6,6 +6,8 @@ DEMO/ 內的封裝屬歷史交付範例，僅供示範參考，非官方課程�
 
 # MS-4019 備課指南（講師用）
 
+[English](teaching-guide.en.md) \| **繁體中文** \| [简体中文](teaching-guide.zh-cn.md)
+
 > **MS-4019-A：Transform your everyday business processes with agents** — 教商務使用者用**無程式**方式，在 **Microsoft 365 Copilot Chat** 與 **SharePoint** 建立、管理、分享與使用 agent。
 > 對象：一般商務使用者（無需寫程式）｜等級：Beginner｜時長：1 天｜完訓：**Achievement Code（無 Applied Skills 憑證、無認證考試）**
 > 內容 as-of：2026-07（每次開課前請對照 MCT Download Center 的 **Change Log** 複查是否改版）
@@ -92,6 +94,16 @@ DEMO/ 內的封裝屬歷史交付範例，僅供示範參考，非官方課程�
 | L1 Analyst | 用 Analyst 分析 **Project Nexus 問卷**試算表 | ~15–20 分 | 需先下載官方範例 xlsx；Analyst 會**跑數個 Python 步驟**，請學員耐心等聚合結果；回應間可能有大片空白（已知顯示問題，往上捲即可看到結果）。 |
 | L2 Researcher | 用 Researcher 跨 Outlook/OneDrive/Teams 彙整**自己的**資料 | ~20 分 | 複雜查詢**耗時較久**、回應常長達 8–10 頁 → **提醒學員追問「請摘要成重點」**。用自己資料，避免機敏內容。 |
 | L3 Agent choice | 自選一個（非 Analyst/Researcher）prebuilt agent 解決近 90 天的實際工作 | ~15–20 分 | 鼓勵多試幾個 agent；此 Lab 目的在「看見 agent 的廣度」。 |
+
+**客製 Session 0 Prebuilt Agent Labs**：BYOS 是指學員使用自己的訂閱與租戶完成 Lab；其中 Analyst 使用官方提供的 Project Nexus 範例，Researcher 與 Agent choice 則會連接或帶入學員可存取的工作資料。若班級沒有可公開討論的 Outlook／Teams／OneDrive 素材，或要讓全班用同一組輸入驗證結果，可改用 `docs/` 的兩條原創產業軌道：
+
+- **Retail（Tailwind Traders）**：`docs/retail/session-0-*`。5 個獨立 Lab 對應 Analyst、Researcher、Prompt Coach、Idea Coach、Writing Coach；從 360 筆會員／取貨問卷、Mega Sale 全通路簡報、Prompt Coach 的 S06/S07 共同素材，到白金會員搶先購與門市／會員溝通草稿，全部延續 Session 1–2 的 12 間門市與 Mega Sale 世界觀。
+- **Electronics Manufacturing（Tailwind Traders）**：`docs/electronics-manufacturing/session-0-*`。另以 4 座 FATP 廠、5 條產線、360 筆 Q3 IQC／OTD 稽核、Peak Shipment 量產整備與 TW-C2／MY-P4 AOI 快速換線提案，建立與零售完全分離的產業場景。
+
+**教學節奏選擇**：依各頁估計，5 個獨立的 Session 0 Lab 全部做完共需 **110–150 分鐘**。標準一日課程的 M2 共 **90 分鐘**，其中講授與討論約 **25–35 分鐘**，實作約 **55–65 分鐘**。標準班安排 **2 個完整 Lab**，例如 Analyst（20–30 分鐘）搭配 Researcher（25–35 分鐘），或選一個資料分析／研究 Lab 搭配一個 Coach Lab。第 3 個 Coach Lab 若要納入，只做精簡版（例如 Prompt Coach 只做 Task 1–3、略過 Task 4，或 Writing Coach 只做 Draft 1），也可改為講師示範或課後作業。只有在延長工作坊或半日場能保留 **110–150 分鐘實作時間**時，才安排完整做完 5 個 Lab。每頁皆有 fallback、邊界測試與明確預期結果。
+
+> [!IMPORTANT]
+> Researcher 的 prompt 即使限定「只用所附 PDF 與公開來源」，仍不能保證生產租戶不會帶入使用者可存取的工作資料。若課堂需要嚴格隔離，改用只含虛構資料的訓練租戶，或於 UI 支援時關閉 Work sources。若網路搜尋被管理員停用，使用 Researcher PDF 第 5 節的虛構外部基準摘錄作為備援。
 
 **示範建議**：可搭配 `DEMO/20260515-Cathy/`（財富管理、法遵、ESG 情境）或 `DEMO/20250909-MOMO/` 的範例檔展示 Analyst/Researcher（**這些為歷史示範素材，非官方教材，請視租戶現況調整**）。
 

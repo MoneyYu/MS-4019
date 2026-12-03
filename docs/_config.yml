@@ -8,6 +8,8 @@ permalink: pretty
 header_pages: []
 exclude:
   - teaching-guide.md
+  - teaching-guide.en.md
+  - teaching-guide.zh-cn.md
 defaults:
   - scope:
       path: ""

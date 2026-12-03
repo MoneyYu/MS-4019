@@ -1,12 +1,14 @@
 ---
 layout: default
 title: Session 2 - Mega Sale Assistant (English)
+lang: en
 ---
 
 # Session 2 - Mega Sale Assistant (English)
 
-[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
+**English** \| [繁體中文](../zh-tw/index.md) \| [简体中文](../zh-cn/index.md)
 
+[← Back to Retail Labs](../../index.md)
 
 ## About this lab
 

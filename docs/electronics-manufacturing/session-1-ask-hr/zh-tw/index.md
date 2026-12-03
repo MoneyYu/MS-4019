@@ -1,17 +1,20 @@
 ---
 layout: default
 title: Session 1 - Ask HR（繁體中文）
+lang: zh-Hant
 ---
 
 # Session 1 - Ask HR（繁體中文）
 
-[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
+[English](../en/index.md) \| **繁體中文** \| [简体中文](../zh-cn/index.md)
+
+[← 返回電子製造業 Labs](../../zh-tw/index.md)
 
 ## 關於本實驗
 
 你將在 **Tailwind Traders**（一家虛構的全球電子製造／EMS-ODM 公司）完成本實驗。
 
-> Tailwind Traders 是虛構公司。請先閱讀[電子製造業情境](../../index.md)。
+> Tailwind Traders 是虛構公司。請先閱讀[電子製造業情境](../../zh-tw/index.md)。
 
 本實驗先用自然語言建立 **Ask HR**，讓它依據員工指南回答假別、班別、福利與 Peak Shipment Week 限制問題；接著新增一個可重複使用的 **skill**，依相同規則預檢並起草請假申請。
 
