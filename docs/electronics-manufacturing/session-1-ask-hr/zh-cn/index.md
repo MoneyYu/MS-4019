@@ -35,6 +35,7 @@ title: Session 1 - Ask HR（简体中文）
 | Done | 你需要准备 | 说明 |
 |---|---|---|
 | [ ] | 可访问 **Microsoft 365 Copilot Chat** 的工作账号 | 打开 [https://m365.cloud.microsoft](https://m365.cloud.microsoft)，确认可以进入 Copilot |
+| [ ] | 支持**嵌入式文件知识**的许可证或计费方式 | 本 Lab 上传 PDF 需要 **Microsoft 365 Copilot 附加许可证**，或 **Copilot Studio 按量付费（Copilot Credits）**。仅有免费 Copilot Chat 且未启用用量计费，无法使用此 Lab 的嵌入式文件知识。 |
 | [ ] | **Agent Builder** 和 **Skills** 访问权限 | 确认可见 **Agents & Skills** > **New agent**；若租户未开放 Skills，使用文末替代步骤 |
 | [ ] | 文件 1（PDF）：[`Employee-Leave-and-Benefits-Guide.pdf`](Employee-Leave-and-Benefits-Guide.pdf) | 7 页员工请假、班次、Peak Shipment 与福利指南 |
 | [ ] | 文件 2（Skill ZIP）：[`leave-request-drafter-skill.zip`](leave-request-drafter-skill.zip) | Task 8.2 使用；**不要解压** |
@@ -75,7 +76,7 @@ Tailwind Traders 有 4 座电子制造厂区与总部研发中心。每年 10 �
 它只能依据我提供的《Employee Leave and Benefits Guide》回答，
 并说明答案来自哪个章节。
 它不能查看任何人的个人休假余额，也不能讨论其他员工的休假、健康或个人信息。
-如果答案取决于员工角色或是否支持 Peak Shipment Week，先提出一个澄清问题。
+如果答案取决于员工角色或 Peak Shipment 支持状态，而该信息尚未提供，只询问缺少的项目。
 语气要清楚、简短、务实。
 ```
 
@@ -108,9 +109,9 @@ Tailwind Traders 有 4 座电子制造厂区与总部研发中心。每年 10 �
 
 # 回答方式
 - 语气友好、清楚、简短，优先使用要点。
-- 如果规则因产线／厂区人员与总部／研发人员不同，先询问角色。
-- 总部／研发人员日期落在 10 月 12–21 日时，询问是否支持 Peak Shipment Week。
-- 如果跨夜班日期不明确，确认班次开始日。
+- 只有当规则确实取决于角色、且角色缺失或模糊时，才询问角色。
+- 若角色是总部／研发人员、日期落在 10 月 12–21 日，且 Peak Shipment 支持状态缺失或模糊，才询问该状态。
+- 若跨夜班的班次开始日缺失或模糊，才确认班次开始日。
 - 涉及申请时，依次说明天数、通知期、材料、审批人与 MyHR 步骤。
 
 # 你不能做什么
@@ -256,7 +257,7 @@ Peak Shipment Week 期间可以请年假吗？
      4) 提前通知，5) 审批人与 MyHR 申请方式。
    ```
 
-3. 更新并重新测试。
+3. 选择 **Update**，打开新对话后重新测试。
 
 ### Task 7.2 - 确认角色与夜班开始日
 
@@ -269,12 +270,13 @@ Peak Shipment Week 期间可以请年假吗？
 2. 如未澄清，添加：
 
    ```text
-   - 针对 10 月 12–21 日休假，先询问员工是产线／厂区人员，
-     还是支持 Peak Shipment Week 的总部／研发人员。
-   - 只要提到跨夜班或 10 月 12 日／10 月 22 日边界，先确认班次开始日。
+   - 针对 10 月 12–21 日休假，只有在角色缺失或模糊时才询问员工角色。
+   - 若角色是总部／研发人员、且 Peak Shipment 支持状态缺失或模糊，才询问该状态。
+   - 若跨夜班的班次开始日缺失或模糊，才确认班次开始日。
    ```
 
-3. 测试两种角色路径。
+3. 选择 **Update**。
+4. 打开新对话，测试两种角色路径。
 
 ---
 
@@ -366,6 +368,9 @@ Hi <主管>，
 - 完整回复控制在 200 字以内。
 ```
 
+4. 选择 **Update** 保存 agent。
+5. 打开新对话，再测试刚上传的 Skill。
+
 ### Task 8.3 - 测试 Skill
 
 **Test-1 - 产线／限制期**
@@ -387,10 +392,11 @@ Hi <主管>，
 **Test-3 - 通知不足**
 
 ```text
-我是总部人员，今天是 10 月 15 日，想在 10 月 18–20 日休 3 天年假。
+我是总部研发人员，而且不支持 Peak Shipment Week。我的申请提交日为 10 月 15 日，
+想在 10 月 18–20 日休 3 天年假，由 Morgan 替班。
 ```
 
-**Expected result：****提前通知不足**，3 天以上须提前 14 个日历日。
+**Expected result：****提前通知不足**，3 天以上须提前 14 个日历日，且不应再次询问角色、Peak Shipment 支持状态或替班人。
 
 **Test-4 - 婚假**
 
@@ -452,3 +458,5 @@ Peak Shipment Week 期间可以请年假吗？
 4. 起草固定格式消息并提醒在 MyHR 提交。
 5. 绝不说休假已批准。
 ```
+
+选择 **Update**，然后打开新对话并重跑 Task 8.3，以验证替代 Instructions。

@@ -35,6 +35,7 @@ title: Session 1 - Ask HR（繁體中文）
 | Done | 你需要準備 | 說明 |
 |---|---|---|
 | [ ] | 可存取 **Microsoft 365 Copilot Chat** 的工作帳號 | 開啟 [https://m365.cloud.microsoft](https://m365.cloud.microsoft)，確認能進入 Copilot |
+| [ ] | 支援**嵌入式檔案知識**的授權或計費方式 | 本 Lab 上傳 PDF 需要 **Microsoft 365 Copilot 附加元件授權**，或 **Copilot Studio 隨用隨付（Copilot Credits）**。僅有免費 Copilot Chat 且未啟用用量計費，無法使用此 Lab 的嵌入式檔案知識。 |
 | [ ] | **Agent Builder** 與 **Skills** 權限 | 在 Copilot 確認可見 **Agents & Skills** > **New agent**，並可新增 Skill；若租戶未開放 Skills，請使用文末替代步驟 |
 | [ ] | 檔案 1（PDF）：[`Employee-Leave-and-Benefits-Guide.pdf`](Employee-Leave-and-Benefits-Guide.pdf) | 7 頁員工請假、輪班、Peak Shipment 與福利指南 |
 | [ ] | 檔案 2（Skill ZIP）：[`leave-request-drafter-skill.zip`](leave-request-drafter-skill.zip) | Task 8.2 使用的現成 Skill；**不要解壓縮** |
@@ -75,7 +76,7 @@ Tailwind Traders 有 4 座電子製造廠區與總部研發中心。每年 10 �
 它只能使用我提供的《Employee Leave and Benefits Guide》回答，
 且每次都要指出答案來自哪一節。
 它不能查看任何人的個人假別餘額，也不能討論其他員工的請假、健康或個人資訊。
-如果答案取決於員工角色或是否支援 Peak Shipment Week，先提出一個澄清問題。
+如果答案取決於員工角色或 Peak Shipment 支援狀態，且資訊尚未提供，只詢問缺少的項目。
 語氣要清楚、簡短、務實。
 ```
 
@@ -108,9 +109,9 @@ Tailwind Traders 有 4 座電子製造廠區與總部研發中心。每年 10 �
 
 # 回答方式
 - 語氣友善、清楚、簡短，使用要點。
-- 若答案因「產線／廠區人員」與「總部／研發人員」不同，先詢問角色。
-- 若日期落在 10 月 12–21 日且員工屬總部／研發，詢問是否支援 Peak Shipment Week。
-- 若跨夜班日期不清楚，確認班別開始日。
+- 只有在規則真的取決於角色、且角色缺少或模糊時，才詢問角色。
+- 若員工是總部／研發人員、日期落在 10 月 12–21 日，且 Peak Shipment 支援狀態缺少或模糊，才詢問此狀態。
+- 若跨夜班的班別開始日缺少或模糊，才確認班別開始日。
 - 涉及申請方式時，依序說明天數、通知期、材料、核准人與 MyHR 步驟。
 
 # 你不能做什麼
@@ -260,7 +261,7 @@ Peak Shipment Week 期間我可以請年假嗎？
      4) 提前通知，5) 核准人與 MyHR 申請方式。
    ```
 
-3. 更新後重新開啟對話測試。
+3. 選擇 **Update**，重新開啟對話後測試。
 
 ### Task 7.2 - 先確認角色與跨夜班開始日
 
@@ -273,12 +274,13 @@ Peak Shipment Week 期間我可以請年假嗎？
 2. 若智慧體直接回答，加入：
 
    ```text
-   - 針對 10 月 12–21 日請假，先詢問員工是產線／廠區人員，
-     還是支援 Peak Shipment Week 的總部／研發人員。
-   - 只要提到跨夜班或 10 月 12 日／10 月 22 日邊界，先確認班別開始日。
+   - 針對 10 月 12–21 日請假，只有在角色缺少或模糊時才詢問員工角色。
+   - 若角色是總部／研發人員、且 Peak Shipment 支援狀態缺少或模糊，才詢問該狀態。
+   - 若跨夜班的班別開始日缺少或模糊，才確認班別開始日。
    ```
 
-3. 測試「廠區產線人員」與「總部／研發，但不支援旺季」兩條路徑。
+3. 選擇 **Update**。
+4. 開啟新對話，測試「廠區產線人員」與「總部／研發，但不支援旺季」兩條路徑。
 
 ---
 
@@ -381,6 +383,9 @@ Hi <主管>，
 
 比較「自動產生」與「現成 Skill」：哪一個觸發描述更精準？哪一個輸出格式更可重複？
 
+5. 選擇 **Update** 儲存智慧體。
+6. 開啟新對話，再測試剛上傳的 Skill。
+
 ### Task 8.3 - 測試 Skill
 
 重新開啟對話並逐項測試。
@@ -404,10 +409,11 @@ Hi <主管>，
 **Test-3 - 提前通知不足**
 
 ```text
-我是總部人員，今天是 10 月 15 日，想在 10 月 18–20 日請 3 天特休。
+我是總部研發人員，而且不支援 Peak Shipment Week。我的申請送出日是 10 月 15 日，
+想在 10 月 18–20 日請 3 天特休，由 Morgan 代理。
 ```
 
-**Expected result：**3 天以上需至少 **14 日曆日**，顯示 **提前通知不足**。
+**Expected result：**3 天以上需至少 **14 日曆日**，顯示 **提前通知不足**，且不應再次詢問角色、Peak Shipment 支援狀態或代理人。
 
 **Test-4 - 婚假**
 
@@ -477,3 +483,5 @@ Peak Shipment Week 期間我可以請年假嗎？
 4. 起草固定格式訊息，提醒在 MyHR 送出。
 5. 絕不說請假已核准。
 ```
+
+選擇 **Update**，再開新對話並重跑 Task 8.3，以驗證替代 Instructions。

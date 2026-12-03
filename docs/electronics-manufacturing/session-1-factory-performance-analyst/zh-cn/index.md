@@ -35,8 +35,9 @@ title: Session 1 - Factory Performance Analyst（简体中文）
 | Done | 你需要准备 | 说明 |
 |---|---|---|
 | [ ] | 可访问 **Microsoft 365 Copilot Chat** 的工作账号 | 打开 [https://m365.cloud.microsoft](https://m365.cloud.microsoft) |
-| [ ] | **Analyst** 权限 | Round 1 使用；没有时看文末替代步骤 |
-| [ ] | **Agent Builder**、代码分析和 **Skills** 权限 | Round 2 与 Round 3 使用 |
+| [ ] | 可使用 **Analyst** 的 **Microsoft 365 Copilot 许可证** | 仅 Round 1 需要；若无法使用 Analyst，请按文末参考行为完成 Round 1 |
+| [ ] | 支持**嵌入式文件知识**的许可证或计费方式 | Round 2–3 上传 Excel 需要 **Microsoft 365 Copilot 附加许可证**，或 **Copilot Studio 按量付费（Copilot Credits）**。仅有免费 Copilot Chat 且未启用用量计费，无法使用嵌入式 Excel 知识。 |
+| [ ] | **Agent Builder**、代码数据分析和 **Skills** 权限 | Round 2 与 Round 3 使用；直接在聊天中附加文件只是读取数据的替代方式，不能替代共享嵌入式知识 |
 | [ ] | 文件 1（Excel）：[`Peak-Ramp-Production-Data.xlsx`](Peak-Ramp-Production-Data.xlsx) | 单工作表、2,800 行、50 个 SKU、12 列 |
 | [ ] | 文件 2（Skill ZIP）：[`daily-production-flash-report-skill.zip`](daily-production-flash-report-skill.zip) | Task 5 使用；**不要解压** |
 
@@ -90,8 +91,10 @@ title: Session 1 - Factory Performance Analyst（简体中文）
 - **最佳日期／类别：**按总**产值金额**排序
 - **物料警示：**报表日期**夜班期末快照**中，关键物料库存 `< 500`
 - **不得加总库存：**不能将日班、夜班或不同日期的库存相加
-- **低良率：**`良品数总和 ÷ (良品数总和 + 不良品数总和) < 95.0%`
-- **良率粒度：**同一厂区、产线、产品，跨两个班次汇总
+- **报表日期解析：**未提供日期，或明确要求最新一天时使用 **10 月 21 日**；若使用“今天／昨天”或日期超出 `10 月 15–21 日`，先列出可用日期并要求确认
+- **低良率：**先筛选到解析后的报表日期，再计算`良品数总和 ÷ (良品数总和 + 不良品数总和) < 95.0%`
+- **良率粒度：**同一厂区、产线、产品，在**该日期**跨两个班次汇总
+- Q3 可分析整周绩效；若列出 **10 月 21 日日终快照**，须与整周总数分开标示
 - **管理摘要：**先给结论
 - 成本或毛利：回答**“数据中没有”**
 
@@ -156,8 +159,12 @@ Peak Shipment Week 期间，哪一天与哪个产品类别的产值表现最好�
 先用一句话给结论，再列关键数字，最后最多 3 点“这意味着什么”。
 必须执行：
 - 最佳日期和类别按总产值金额排序。
+- 报表日期未提供、或明确要求最新一天时使用 10 月 21 日；若是“今天”、
+  “昨天”或范围外日期，先列出 10 月 15–21 日并要求确认。
 - 关键物料低库存为报表日期夜班期末库存低于 500，不可跨班累加。
-- 加权良率低于 95% 时警示。
+- 每日良率须先筛选到解析后的报表日期，再跨两个班次计算良品数总和除以
+  良品加不良品总和，低于 95% 时警示。
+- 整周管理摘要可使用整周数据；10 月 21 日日终快照要与整周总数分开。
 - 如果没有成本或毛利，必须回答“数据中没有”。
 语气要清晰、务实。
 ```
@@ -175,12 +182,18 @@ You are Factory Performance Analyst.
 
 # Business rules
 - Peak Shipment Week is 15–21 October.
+- If no report date is supplied, or the user explicitly asks for the latest
+  date, use 21 October. For "today", "yesterday", or an out-of-range date,
+  list 15–21 October and ask the user to choose a date.
 - Low key-material stock means Night-shift closing Key Material Stock < 500
   on the report date.
 - Never sum stock across shifts or dates.
 - Weighted yield = SUM(Good Units) / (SUM(Good Units) + SUM(Defect Units)).
-- Flag weighted yield below 95.0% at Plant, Line Code and Product grain
-  across both shifts.
+- For daily yield checks, filter to the resolved report date first, then flag
+  weighted yield below 95.0% at Plant, Line Code and Product grain across
+  both shifts on that date.
+- A full-week management summary may use all dates; label any 21 October
+  daily snapshot separately from weekly totals.
 - Unit manufacturing cost and gross margin are not in the data.
 
 # How you answer
@@ -267,13 +280,15 @@ You are Factory Performance Analyst.
 1. 编辑 Factory Performance Analyst。
 2. 在 **Skills** > **Add** 上传 `daily-production-flash-report-skill.zip`。
 3. 检查两个打包文件。
+4. 选择 **Update** 保存 agent。
+5. 打开新对话，再测试刚上传的 Skill。
 
 **`SKILL.md` 预览**
 
 ```markdown
 ---
 name: daily-production-flash-report
-description: 以固定格式生成 Peak Shipment 每日量产快报；当用户要求生产快报、每日工厂摘要、日报或数据中最新一天时使用。
+description: 以固定格式生成 Peak Shipment 每日量产快报；只有用户明确要求生产快报、每日工厂摘要或日报时使用，不论日期如何表述。不要用于一般库存、良率或绩效分析问题。
 ---
 
 # 每日量产快报
@@ -285,7 +300,7 @@ description: 以固定格式生成 Peak Shipment 每日量产快报；当用户�
 3. 按总产值金额为日期与产品类别排序。
 4. 与前一天比较；10 月 15 日跳过前日比较。
 5. 物料风险使用当日夜班的日终快照，将关键物料库存低于 500 标记为警示；不可跨班次或跨日期累加库存。
-6. 良率风险使用加权良率：总良品数 ÷（总良品数＋总不良品数），在厂区、产线代码、产品层级跨两个班次汇总，低于 95.0% 时警示。
+6. 良率风险先将数据筛选到报表日期，再使用加权良率：总良品数 ÷（总良品数＋总不良品数）；在该日期跨两个班次、按厂区、产线代码与产品层级汇总，低于 95.0% 时警示。
 7. 按 flash-report-template.md 填写，不可改变标题或顺序。
 8. 添加一张“各产品类别产值金额”柱状图。
 
@@ -319,6 +334,8 @@ description: 以固定格式生成 Peak Shipment 每日量产快报；当用户�
 
 ### Task 5.2 - 测试 Skill
 
+以下每一项测试都打开新对话，不要将前一个 flash report 对话带入下一项验证。
+
 **Test-1**
 
 ```text
@@ -342,14 +359,22 @@ description: 以固定格式生成 Peak Shipment 每日量产快报；当用户�
 ```
 
 **Expected result：**使用 **10 月 21 日**，列出 4 个低库存与 2 个低良率组。
+两个日报低良率结果应为 `TT-NET-800G Optical Transceiver` **92.42%**，以及 `TT-AUT-ADAS-V3 Domain Controller` **92.37%**。
 
 **Test-4**
 
 ```text
-Peak Shipment Week 期间哪一天与哪个类别产值最好？
+Peak Shipment Week 期间，哪一天与哪个产品类别的产值表现最好？
 ```
 
-**Expected result：**返回普通分析，不使用快报模板。
+**Expected result：**返回普通分析，且**不应调用** flash-report Skill。完整结果为：
+- 最佳日：**10 月 15 日**
+- 最佳类别：**AI 服务器主板**
+- 10 月 15 日总产值：**USD 104,844,030**
+- 10 月 15 日良品：**87,346 件**
+- 高于第二名日期 **36.57%**
+
+如果 Agent Builder 的诊断界面可显示工具／Skill 使用状态，确认 `daily-production-flash-report` 未被调用；仅看到回答没有使用模板并不足够。
 
 **Relative-date test**
 
@@ -358,6 +383,24 @@ Peak Shipment Week 期间哪一天与哪个类别产值最好？
 ```
 
 **Expected result：**列出可用日期 `10 月 15–21 日` 并要求确认，不得默认替换成 10 月 21 日。
+
+**Q2 重测 — 新开对话**
+
+```text
+最新一天有哪些产品面临关键物料风险？
+```
+
+**Expected result：**返回普通分析，不使用快报模板，并只列出 4 行低于 500 的夜班期末数据。
+
+**Q3 重测 — 新开对话**
+
+```text
+请为管理层总结 Peak Shipment Week 的量产绩效。
+```
+
+**Expected result：**先给结论，再列关键数字与最多 3 点含义；10 月 21 日日终警示须与整周总数分开标示。
+
+完成后，填写 Task 1.4 比较表的 **Round 3** 列。
 
 ---
 
@@ -402,10 +445,12 @@ Round 1 参考行为：
 1. 确认日期；未给日期或要求“最新”时使用 10 月 21 日。
 2. 相对日期或范围外日期，列出 10 月 15–21 日并要求确认。
 3. 所有数字使用代码计算。
-4. 应用夜班期末低库存与跨班加权良率。
+4. 先筛选到解析后的报表日期，再应用当日夜班期末低库存与跨班加权良率。
 5. 固定输出：核心结论、关键数字、Top 5 产品、警示、今日行动。
 6. 成本或毛利缺失时说“数据中没有”。
 ```
+
+选择 **Update**，打开新对话并重跑 Task 5.2，以验证替代 Instructions。
 
 ## 如果 Knowledge 中的 Excel 未被分析
 

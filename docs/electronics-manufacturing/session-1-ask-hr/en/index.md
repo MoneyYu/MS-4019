@@ -35,6 +35,7 @@ You'll learn how to:
 | Done | What you need | Details |
 |---|---|---|
 | [ ] | A work account with access to **Microsoft 365 Copilot Chat** | Open [https://m365.cloud.microsoft](https://m365.cloud.microsoft) and confirm that Copilot opens |
+| [ ] | A license/billing model that supports **embedded file knowledge** | Uploading this Lab's PDF requires either a **Microsoft 365 Copilot add-on license** or **Copilot Studio pay-as-you-go (Copilot Credits)**. Bare Copilot Chat without usage-based billing is not sufficient for embedded files. |
 | [ ] | Access to **Agent Builder** and **Skills** | Confirm **Agents & Skills** > **New agent** and the Skills panel. If Skills are blocked, use the fallback at the end |
 | [ ] | File 1 (PDF): [`Employee-Leave-and-Benefits-Guide.pdf`](Employee-Leave-and-Benefits-Guide.pdf) | 7-page guide covering leave, shifts, Peak Shipment rules and benefits |
 | [ ] | File 2 (Skill package): [`leave-request-drafter-skill.zip`](leave-request-drafter-skill.zip) | Ready-made package for Task 8.2. **Don't unzip it.** |
@@ -79,8 +80,8 @@ It must answer only from the Employee Leave and Benefits Guide I provide and
 always state which section the answer comes from.
 It cannot see anyone's leave balance and must never discuss another
 employee's leave, health or personal information.
-If the answer depends on employee role or whether someone supports Peak
-Shipment Week, ask one clarifying question first.
+If the answer depends on employee role or Peak Shipment support and that
+information is missing, ask only for the missing clarification.
 Use a clear, brief and practical tone.
 ```
 
@@ -113,10 +114,11 @@ You are Ask HR, the Tailwind Traders leave, shift and benefits helper.
 
 # How you answer
 - Be friendly, clear and brief. Prefer bullets.
-- If rules differ for factory floor / production and HQ/R&D, ask the role first.
+- Ask the role only when the applicable rule depends on it and the role is
+  missing or ambiguous.
 - For HQ/R&D dates in 12–21 October, ask whether the employee supports
-  Peak Shipment Week.
-- When an overnight-shift date is unclear, confirm the shift start date.
+  Peak Shipment Week only when that status is missing or ambiguous.
+- For an overnight shift, ask for the shift start date only when it is missing or ambiguous.
 - For application questions, state days, notice, evidence, approver and
   the MyHR submission step.
 
@@ -266,7 +268,7 @@ How much statutory maternity leave do I get in my country?
      4) advance notice, 5) approver and the MyHR submission step.
    ```
 
-3. Save, open a new chat and test again.
+3. Select **Update**, open a new chat, and test again.
 
 ### Task 7.2 - Confirm role and overnight shift start
 
@@ -279,13 +281,13 @@ How much statutory maternity leave do I get in my country?
 2. If the agent answers without clarification, add:
 
    ```text
-   - For leave dated 12–21 October, first ask whether the employee is
-     factory floor / production or HQ/R&D supporting Peak Shipment Week.
-   - Whenever a request mentions an overnight shift or the 12 or 22 October
-     boundary, confirm the shift start date before applying the restriction.
+   - For leave dated 12–21 October, ask for the employee role only if it is missing or ambiguous.
+   - If the role is HQ/R&D and Peak Shipment support status is missing or ambiguous, ask for it.
+   - For an overnight shift, ask for the shift start date only if it is missing or ambiguous.
    ```
 
-3. Test both factory-floor and HQ/R&D paths.
+3. Select **Update**.
+4. Open a fresh chat and test both factory-floor and HQ/R&D paths.
 
 ---
 
@@ -389,6 +391,9 @@ Thank you,
 
 Compare the generated Skill with this package. Which description is a clearer trigger? Which output format is easier to repeat?
 
+5. Select **Update** to save the agent.
+6. Open a fresh chat before testing the uploaded Skill.
+
 ### Task 8.3 - Test the skill
 
 Open a fresh chat for each case.
@@ -412,10 +417,11 @@ I am HQ/R&D and do not support Peak Shipment Week. I submitted on 1 October and 
 **Test-3 - Not enough notice**
 
 ```text
-I am HQ staff. Today is 15 October. I want three days of annual leave from 18–20 October.
+I am HQ/R&D staff and I do not support Peak Shipment Week. My submission date is 15 October.
+I want three days of annual leave from 18–20 October, and Morgan will cover my work.
 ```
 
-**Expected result:** Three or more days need **14 calendar days**; show **Not enough notice**.
+**Expected result:** Three or more days need **14 calendar days**; show **Not enough notice** without asking for the role, Peak Shipment support status, or cover again.
 
 **Test-4 - Marriage leave**
 
@@ -481,3 +487,5 @@ When the employee explicitly asks to apply for or draft a leave request:
 4. Draft a fixed-format manager message and remind the user to submit in MyHR.
 5. Never say the leave is approved.
 ```
+
+Select **Update**, then open a fresh chat and rerun Task 8.3 to test the fallback instructions.
