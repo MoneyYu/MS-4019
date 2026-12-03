@@ -46,7 +46,9 @@ Tailwind Traders 在桃園、新竹、高雄與檳城設有 4 座 Final Assembly
 | You need | Ask HR | Factory Performance Analyst |
 |---|:---:|:---:|
 | 可存取 Microsoft 365 Copilot Chat 的工作帳號 | ✅ | ✅ |
+| 支援嵌入式 PDF／Excel 知識的 **Microsoft 365 Copilot 授權**或 **Copilot Studio 隨用隨付（Copilot Credits）** | ✅ | ✅ |
+| 僅有免費 Copilot Chat、未啟用用量計費 | ❌ | ❌ |
 | Agent Builder 的 Agent／Skills 功能 | ✅ | ✅ |
-| Analyst agent | – | 建議 |
+| Analyst agent（需 Microsoft 365 Copilot 授權，僅 Round 1） | – | ✅ |
 | Code Interpreter／資料分析能力 | – | ✅ |
 | 本 Lab 提供的 PDF、Excel 或 Skill ZIP | ✅ | ✅ |

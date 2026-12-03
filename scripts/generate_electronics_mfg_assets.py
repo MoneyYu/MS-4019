@@ -854,7 +854,7 @@ Hi <主管>，
 FLASH_SKILLS = {
     "en": """---
 name: daily-production-flash-report
-description: Creates the Peak Shipment daily production flash report in a fixed format. Use for a production flash report, daily factory summary, daily report, or the latest day in the data.
+description: Creates the Peak Shipment daily production flash report in a fixed format. Use when the user explicitly requests a production flash report, daily factory summary, or daily report, regardless of how the date is phrased. Do not use for a normal stock, yield, or performance analysis question.
 ---
 
 # Daily production flash report
@@ -866,7 +866,7 @@ description: Creates the Peak Shipment daily production flash report in a fixed 
 3. Rank days and categories by total Output Value.
 4. Compare the report date with the previous day; skip the comparison for 15 Oct.
 5. For material risk, use the Night shift end-of-day snapshot on that date and flag Key Material Stock below 500. Never sum stock across shifts or days.
-6. For yield risk, use weighted yield: sum(Good Units) / (sum(Good Units) + sum(Defect Units)) and flag results below 95.0% at Plant, Line Code and Product grain across both shifts.
+6. For yield risk, first filter the workbook to the report date, then use weighted yield: sum(Good Units) / (sum(Good Units) + sum(Defect Units)). Flag results below 95.0% at Plant, Line Code and Product grain across both shifts on that date.
 7. Fill flash-report-template.md without changing the headings or order.
 8. Add one bar chart: Output Value by Category for the report date.
 
@@ -878,7 +878,7 @@ description: Creates the Peak Shipment daily production flash report in a fixed 
 """,
     "zh-tw": """---
 name: daily-production-flash-report
-description: 以固定格式建立 Peak Shipment 每日量產快報；當使用者要求生產快報、每日工廠摘要、日報或資料中最新一天時使用。
+description: 以固定格式建立 Peak Shipment 每日量產快報；只有使用者明確要求生產快報、每日工廠摘要或日報時使用，不論日期如何表達。不要用於一般庫存、良率或績效分析問題。
 ---
 
 # 每日量產快報
@@ -890,7 +890,7 @@ description: 以固定格式建立 Peak Shipment 每日量產快報；當使用�
 3. 以總產值金額排序日期與產品類別。
 4. 與前一天比較；10 月 15 日略過前日比較。
 5. 料況風險使用當日夜班的日終快照，將關鍵料件庫存低於 500 標示為警示；不可跨班別或跨日加總庫存。
-6. 良率風險使用加權良率：總良品數 ÷（總良品數＋總不良品數），在廠區、產線代碼、產品層級跨兩班彙總，低於 95.0% 時警示。
+6. 良率風險先將資料篩選到報表日期，再使用加權良率：總良品數 ÷（總良品數＋總不良品數）；在該日期跨兩班、依廠區、產線代碼與產品層級彙總，低於 95.0% 時警示。
 7. 依 flash-report-template.md 填寫，且不可更改標題或順序。
 8. 加入一張「各產品類別產值金額」長條圖。
 
@@ -902,7 +902,7 @@ description: 以固定格式建立 Peak Shipment 每日量產快報；當使用�
 """,
     "zh-cn": """---
 name: daily-production-flash-report
-description: 以固定格式生成 Peak Shipment 每日量产快报；当用户要求生产快报、每日工厂摘要、日报或数据中最新一天时使用。
+description: 以固定格式生成 Peak Shipment 每日量产快报；只有用户明确要求生产快报、每日工厂摘要或日报时使用，不论日期如何表述。不要用于一般库存、良率或绩效分析问题。
 ---
 
 # 每日量产快报
@@ -914,7 +914,7 @@ description: 以固定格式生成 Peak Shipment 每日量产快报；当用户�
 3. 按总产值金额为日期与产品类别排序。
 4. 与前一天比较；10 月 15 日跳过前日比较。
 5. 物料风险使用当日夜班的日终快照，将关键物料库存低于 500 标记为警示；不可跨班次或跨日期累加库存。
-6. 良率风险使用加权良率：总良品数 ÷（总良品数＋总不良品数），在厂区、产线代码、产品层级跨两个班次汇总，低于 95.0% 时警示。
+6. 良率风险先将数据筛选到报表日期，再使用加权良率：总良品数 ÷（总良品数＋总不良品数）；在该日期跨两个班次、按厂区、产线代码与产品层级汇总，低于 95.0% 时警示。
 7. 按 flash-report-template.md 填写，不可改变标题或顺序。
 8. 添加一张“各产品类别产值金额”柱状图。
 

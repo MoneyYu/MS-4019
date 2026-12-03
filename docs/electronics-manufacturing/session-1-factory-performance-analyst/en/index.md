@@ -35,8 +35,9 @@ You'll learn how to:
 | Done | What you need | Details |
 |---|---|---|
 | [ ] | A work account with **Microsoft 365 Copilot Chat** access | Open [https://m365.cloud.microsoft](https://m365.cloud.microsoft) |
-| [ ] | Access to **Analyst** | Used in Round 1; skip to the fallback if unavailable |
-| [ ] | Access to **Agent Builder**, code-based data analysis and **Skills** | Used in Rounds 2 and 3 |
+| [ ] | A **Microsoft 365 Copilot license** for **Analyst** | Required for Round 1 only; if unavailable, use the reference behavior in the note at the end |
+| [ ] | A license/billing model that supports **embedded file knowledge** | Uploading the Excel for Rounds 2–3 requires either a **Microsoft 365 Copilot add-on license** or **Copilot Studio pay-as-you-go (Copilot Credits)**. Bare Copilot Chat without usage-based billing is not sufficient for embedded Excel knowledge. |
+| [ ] | Access to **Agent Builder**, code-based data analysis and **Skills** | Used in Rounds 2 and 3; the direct-chat file attachment is only a fallback for reading the workbook, not for sharing embedded knowledge |
 | [ ] | File 1 (Excel): [`Peak-Ramp-Production-Data.xlsx`](Peak-Ramp-Production-Data.xlsx) | One sheet, 2,800 rows, 50 SKUs, 12 columns |
 | [ ] | File 2 (Skill package): [`daily-production-flash-report-skill.zip`](daily-production-flash-report-skill.zip) | Ready-made package for Task 5. **Don't unzip it.** |
 
@@ -90,8 +91,10 @@ During **Peak Shipment Week (15–21 October)**, Tailwind Traders prepares a dai
 - **Best day/category:** rank by total **Output Value**
 - **Low material stock:** `Key Material Stock < 500` in the **Night-shift closing snapshot** on the report date
 - **Never sum stock:** do not add Day/Night or different dates
-- **Low yield:** `SUM(Good Units) / (SUM(Good Units) + SUM(Defect Units)) < 95.0%`
-- **Yield grain:** Plant + Line Code + Product, across both shifts
+- **Report-date resolution:** if no date is supplied, or the user explicitly asks for the latest date, use **21 Oct**. For a relative (`today` / `yesterday`) or out-of-range date, list **15–21 Oct** and ask the user which date to report.
+- **Low yield:** first filter to the resolved report date, then calculate `SUM(Good Units) / (SUM(Good Units) + SUM(Defect Units)) < 95.0%`
+- **Yield grain:** Plant + Line Code + Product, across both shifts **on that date**
+- Q3 may summarize the full week; label any **21 Oct daily snapshot** separately from weekly totals
 - **Management answer:** conclusion first
 - Missing cost or margin: answer **“Not in the data”**
 
@@ -162,9 +165,15 @@ Start with one conclusion sentence, then key numbers, then up to 3
 "What this means" points.
 Apply these rules:
 - Rank best day and category by total Output Value.
+- For report-date questions, use 21 Oct only when no date is supplied or the
+  latest date is explicitly requested. For "today", "yesterday", or an
+  out-of-range date, list 15–21 Oct and ask which date to use.
 - Low material stock means the report date's Night-shift closing stock is below 500.
 - Never sum stock across shifts.
-- Weighted yield is Good Units / (Good Units + Defect Units), and below 95% is an alert.
+- For a daily yield check, first filter to the resolved report date, then
+  calculate SUM(Good Units) / (SUM(Good Units) + SUM(Defect Units)) across
+  both shifts; below 95% is an alert.
+- A weekly management summary can use the full week, but label any daily snapshot.
 - If cost or margin is absent, say "Not in the data".
 Use a clear and practical management tone.
 ```
@@ -184,12 +193,18 @@ You are Factory Performance Analyst.
 
 # Business rules
 - Peak Shipment Week is 15–21 October.
+- If no report date is supplied, or the user explicitly asks for the latest
+  date, use 21 October. For "today", "yesterday", or an out-of-range date,
+  list 15–21 October and ask the user to choose a date.
 - Low key-material stock means Night-shift closing Key Material Stock < 500
   on the report date.
 - Never sum stock across shifts or dates.
 - Weighted yield = SUM(Good Units) / (SUM(Good Units) + SUM(Defect Units)).
-- Flag weighted yield below 95.0% at Plant, Line Code and Product grain
-  across both shifts.
+- For daily yield checks, filter to the resolved report date first, then flag
+  weighted yield below 95.0% at Plant, Line Code and Product grain across
+  both shifts on that date.
+- A full-week management summary may use all dates; label any 21 October
+  daily snapshot separately from weekly totals.
 - Unit manufacturing cost and gross margin are not in the data.
 
 # How you answer
@@ -284,13 +299,15 @@ If a date-only filter returns five rows, it incorrectly counted the Day-shift re
 1. Edit Factory Performance Analyst.
 2. Under **Skills** > **Add**, upload `daily-production-flash-report-skill.zip`. Do not unzip it.
 3. Review both packaged files.
+4. Select **Update** to save the agent.
+5. Open a fresh chat before testing the uploaded Skill.
 
 **`SKILL.md` preview**
 
 ```markdown
 ---
 name: daily-production-flash-report
-description: Creates the Peak Shipment daily production flash report in a fixed format. Use for a production flash report, daily factory summary, daily report, or the latest day in the data.
+description: Creates the Peak Shipment daily production flash report in a fixed format. Use when the user explicitly requests a production flash report, daily factory summary, or daily report, regardless of how the date is phrased. Do not use for a normal stock, yield, or performance analysis question.
 ---
 
 # Daily production flash report
@@ -302,7 +319,7 @@ description: Creates the Peak Shipment daily production flash report in a fixed 
 3. Rank days and categories by total Output Value.
 4. Compare the report date with the previous day; skip the comparison for 15 Oct.
 5. For material risk, use the Night shift end-of-day snapshot on that date and flag Key Material Stock below 500. Never sum stock across shifts or days.
-6. For yield risk, use weighted yield: sum(Good Units) / (sum(Good Units) + sum(Defect Units)) and flag results below 95.0% at Plant, Line Code and Product grain across both shifts.
+6. For yield risk, first filter the workbook to the report date, then use weighted yield: sum(Good Units) / (sum(Good Units) + sum(Defect Units)). Flag results below 95.0% at Plant, Line Code and Product grain across both shifts on that date.
 7. Fill flash-report-template.md without changing the headings or order.
 8. Add one bar chart: Output Value by Category for the report date.
 
@@ -336,6 +353,8 @@ description: Creates the Peak Shipment daily production flash report in a fixed 
 
 ### Task 5.2 - Test the skill
 
+Open a fresh chat for each test below. Do not carry the prior flash-report conversation into the next check.
+
 **Test-1**
 
 ```text
@@ -359,14 +378,22 @@ Generate the latest flash report.
 ```
 
 **Expected result:** Use **21 October** and list the four low-stock and two low-yield groups.
+The two daily low-yield results are `TT-NET-800G Optical Transceiver` at **92.42%** and `TT-AUT-ADAS-V3 Domain Controller` at **92.37%**.
 
 **Test-4**
 
 ```text
-Which day and category generated the highest output value?
+Which day and which product category generated the highest output value during Peak Shipment Week?
 ```
 
-**Expected result:** Return normal analysis, not the flash-report template.
+**Expected result:** Return normal analysis and do **not** invoke the flash-report Skill. The result is:
+- Best day: **15 October**
+- Best category: **AI Server Boards**
+- 15 October total Output Value: **USD 104,844,030**
+- 15 October Good Units: **87,346**
+- **36.57%** above the second-best day
+
+If the authoring or diagnostic view exposes tool/Skill usage, confirm that `daily-production-flash-report` was not invoked. A response that merely avoids the template is not enough.
 
 **Relative-date test**
 
@@ -375,6 +402,24 @@ Generate today's flash report.
 ```
 
 **Expected result:** List the available dates `15–21 Oct` and ask for confirmation; never silently replace the date with 21 Oct.
+
+**Q2 retest — fresh chat**
+
+```text
+Which products are at key-material risk on the latest day?
+```
+
+**Expected result:** Return normal analysis (not a flash report) and list exactly the four Night-closing rows below 500.
+
+**Q3 retest — fresh chat**
+
+```text
+Summarize Peak Shipment Week production performance for the management team.
+```
+
+**Expected result:** Start with a conclusion, then key figures and at most three implications. Any 21 October daily alert snapshot must be labeled separately from full-week totals.
+
+After these retests, fill the **Round 3** column in the Task 1.4 comparison table.
 
 ---
 
@@ -417,10 +462,13 @@ When the user asks for a daily flash report:
 1. Confirm the date. If none or "latest" is provided, use 21 Oct.
 2. For relative or out-of-range dates, list 15–21 Oct and ask for confirmation.
 3. Use code for all numbers.
-4. Apply Night-closing low stock and cross-shift weighted yield.
+4. Filter to the resolved report date, then apply Night-closing low stock and
+   cross-shift weighted yield on that date.
 5. Use fixed sections: Headline, Key numbers, Top 5 products, Alerts, Actions.
 6. Say "Not in the data" for missing cost or margin.
 ```
+
+Select **Update**, open a fresh chat, and rerun Task 5.2 to test the fallback instructions.
 
 ## Note: If embedded Excel isn't analyzed
 
