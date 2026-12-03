@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css?v=20261130-3' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-wrap header-row">
+      <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <nav class="site-nav">
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/retail/' | relative_url }}">Retail</a>
+        <a href="{{ '/electronics-manufacturing/' | relative_url }}">Electronics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="site-wrap markdown-body">
+      {{ content }}
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-wrap footer-text">
+      {{ site.title }}
+    </div>
+  </footer>
+  <script>
+    (function () {
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          return navigator.clipboard.writeText(text);
+        }
+        return new Promise(function (resolve, reject) {
+          try {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.focus();
+            ta.select();
+            var ok = document.execCommand('copy');
+            document.body.removeChild(ta);
+            if (ok) resolve();
+            else reject(new Error('copy failed'));
+          } catch (e) {
+            reject(e);
+          }
+        });
+      }
+
+      function addCopyButtons() {
+        var blocks = document.querySelectorAll('.language-text pre');
+        blocks.forEach(function (pre) {
+          if (pre.querySelector('.copy-btn')) return;
+          pre.classList.add('copy-enabled');
+
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'copy-btn';
+          btn.textContent = 'Copy';
+          btn.setAttribute('aria-label', 'Copy prompt');
+          btn.addEventListener('click', function () {
+            var code = pre.querySelector('code');
+            var text = code ? code.innerText : pre.innerText;
+            copyText(text).then(function () {
+              btn.textContent = 'Copied';
+              setTimeout(function () {
+                btn.textContent = 'Copy';
+              }, 1200);
+            }).catch(function () {
+              btn.textContent = 'Failed';
+              setTimeout(function () {
+                btn.textContent = 'Copy';
+              }, 1200);
+            });
+          });
+
+          pre.appendChild(btn);
+        });
+      }
+
+      function enhanceCallouts() {
+        var calloutTypes = ['NOTE', 'TIP', 'IMPORTANT', 'WARNING', 'CAUTION'];
+        var pattern = new RegExp('^\\s*\\[!(' + calloutTypes.join('|') + ')\\]\\s*', 'i');
+        var blocks = document.querySelectorAll('.markdown-body blockquote');
+        blocks.forEach(function (bq) {
+          var firstP = bq.querySelector('p');
+          if (!firstP) return;
+          var text = firstP.textContent.trim();
+          var m = text.match(pattern);
+          if (!m) return;
+
+          var type = m[1].toLowerCase();
+          firstP.innerHTML = firstP.innerHTML.replace(pattern, '');
+
+          var wrapper = document.createElement('div');
+          wrapper.className = 'callout callout-' + type;
+
+          var title = document.createElement('div');
+          title.className = 'callout-title';
+          title.textContent = m[1].toUpperCase();
+          wrapper.appendChild(title);
+
+          while (bq.firstChild) {
+            wrapper.appendChild(bq.firstChild);
+          }
+          bq.replaceWith(wrapper);
+        });
+      }
+
+      function enhanceDoneCells() {
+        var cells = document.querySelectorAll('.markdown-body table td');
+        cells.forEach(function (td) {
+          var raw = td.textContent.trim().toLowerCase();
+          if (raw === '[ ]') {
+            td.innerHTML = '<span class="todo-box" aria-label="not checked"></span>';
+          } else if (raw === '[x]' || raw === '[✓]') {
+            td.innerHTML = '<span class="todo-box done" aria-label="checked"></span>';
+          }
+        });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', function () {
+          addCopyButtons();
+          enhanceCallouts();
+          enhanceDoneCells();
+        });
+      } else {
+        addCopyButtons();
+        enhanceCallouts();
+        enhanceDoneCells();
+      }
+    })();
+  </script>
+</body>
+</html>

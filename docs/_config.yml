@@ -1,0 +1,15 @@
+title: MS-4019 Hands-On Labs
+description: Tailwind Traders labs for building Microsoft 365 Copilot agents
+url: https://moneyyu.github.io
+baseurl: /MS-4019
+theme: minima
+markdown: kramdown
+permalink: pretty
+header_pages: []
+exclude:
+  - teaching-guide.md
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

@@ -61,3 +61,11 @@
 #*.PDF   diff=astextplain
 #*.rtf   diff=astextplain
 #*.RTF   diff=astextplain
+
+###############################################################################
+# Lab demo assets are binary and must not receive text/EOL conversion.
+###############################################################################
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.zip binary

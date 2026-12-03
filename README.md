@@ -43,6 +43,13 @@ Training key: B0D6F9509A294AA6
 
 [MS-4019 Lab Files (main.zip)](https://github.com/MicrosoftLearning/MS-4019-Transform-your-everyday-business-processes-with-agents/archive/refs/heads/main.zip)
 
+### Custom Hands-On Labs
+[MS-4019 Custom Lab Hub](docs/index.md)
+
+[Retail Labs - Tailwind Traders](docs/retail/index.md)
+
+[Electronics Manufacturing Labs - Tailwind Traders](docs/electronics-manufacturing/index.md)
+
 ## Course Info
 ![Info](https://mdcontent.yu.money/contents/r94dx88dshfmndusp4dcur6yz.png)
 
