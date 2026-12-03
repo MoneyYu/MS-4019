@@ -1,20 +1,18 @@
 ---
 layout: default
 title: Session 1 - Sale Performance Analyst（繁體中文）
-lang: zh-Hant
 ---
 
 # Session 1 - Sale Performance Analyst（繁體中文）
 
-[English](../en/index.md) \| **繁體中文** \| [简体中文](../zh-cn/index.md)
+[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
 
-[← 返回 Retail Labs](../../zh-tw/index.md)
 
 ## 關於本實驗
 
 你將在 **Tailwind Traders**（一家模擬的健康與美容零售商）中完成本實驗。
 
-> Tailwind Traders 是虛構公司。請先閱讀[公司簡介](../../zh-tw/index.md)。
+> Tailwind Traders 是虛構公司。請先閱讀[公司簡介](../../index.md)。
 
 本實驗會用同一份銷售資料做三輪分析：
 

@@ -6,15 +6,15 @@ lang: zh-Hans
 
 # Session 0 - Analyst（简体中文）
 
-[English](../en/index.md) \| [繁體中文](../zh-tw/index.md) \| **简体中文**
+[English](../en/) \| [繁體中文](../zh-tw/) \| **简体中文**
 
-[← 返回电子制造业 Labs](../../zh-cn/index.md)
+[← 返回电子制造业 Labs](../../zh-cn/)
 
 ## 关于本实验
 
 使用 Microsoft 365 Copilot 的 **Analyst** 分析第三季度进料检验（IQC）和准时交付率（OTD）审核数据，找出旺季前应优先跟进的问题。预计 **20–30 分钟**，无需编程。
 
-> Tailwind Traders 及全部审核数据均为虚构，仅供培训使用。请勿上传真实供应商数据。参见[电子制造业场景](../../zh-cn/index.md)。
+> Tailwind Traders 及全部审核数据均为虚构，仅供培训使用。请勿上传真实供应商数据。参见[电子制造业场景](../../zh-cn/)。
 
 ## 开始前准备
 

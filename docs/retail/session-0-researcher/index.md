@@ -6,9 +6,15 @@ lang: en
 
 # Session 0 - Researcher
 
-[English](en/index.md) \| [繁體中文](zh-tw/index.md) \| [简体中文](zh-cn/index.md)
+[English](en/) \| [繁體中文](zh-tw/) \| [简体中文](zh-cn/)
 
-[English: back to Retail Labs](../index.md) · [繁體中文：返回 Retail Labs](../zh-tw/index.md) · [简体中文：返回 Retail Labs](../zh-cn/index.md)
+[English: back to Retail Labs](../) · [繁體中文：返回 Retail Labs](../zh-tw/) · [简体中文：返回 Retail Labs](../zh-cn/)
+
+## What you'll do
+
+- Turn a fictional Retail briefing pack into a cited decision report.
+- Verify PDF, optional public-web, and fictional benchmark sources privately.
+- Condense the verified findings into a one-page executive briefing.
 
 Choose a language above to open the full lab instructions.
 

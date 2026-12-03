@@ -6,15 +6,15 @@ lang: en
 
 # Session 0 - Idea Coach (English)
 
-**English** \| [繁體中文](../zh-tw/index.md) \| [简体中文](../zh-cn/index.md)
+**English** \| [繁體中文](../zh-tw/) \| [简体中文](../zh-cn/)
 
-[← Back to Electronics Manufacturing Labs](../../index.md)
+[← Back to Electronics Manufacturing Labs](../../)
 
 ## About this lab
 
 Use **Idea Coach** to stress-test a two-plant pilot and make the decision clearer for two different audiences. Allow **20–25 minutes**. There is no download.
 
-> Tailwind Traders and this pilot proposal are fictional and for training only. Do not paste real line, supplier or financial information. See the [electronics manufacturing scenario](../../index.md).
+> Tailwind Traders and this pilot proposal are fictional and for training only. Do not paste real line, supplier or financial information. See the [electronics manufacturing scenario](../../).
 
 ## Before you start
 

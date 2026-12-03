@@ -6,15 +6,15 @@ lang: en
 
 # Session 0 - Analyst (English)
 
-**English** \| [繁體中文](../zh-tw/index.md) \| [简体中文](../zh-cn/index.md)
+**English** \| [繁體中文](../zh-tw/) \| [简体中文](../zh-cn/)
 
-[← Back to Electronics Manufacturing Labs](../../index.md)
+[← Back to Electronics Manufacturing Labs](../../)
 
 ## About this lab
 
 Use **Analyst** in Microsoft 365 Copilot to turn a Q3 incoming quality control (IQC) and on-time delivery (OTD) audit into a prioritization brief. Allow **20–30 minutes**; no coding is required.
 
-> Tailwind Traders and all audit data are fictional and for training only. Do not upload real supplier data. See the [electronics manufacturing scenario](../../index.md).
+> Tailwind Traders and all audit data are fictional and for training only. Do not upload real supplier data. See the [electronics manufacturing scenario](../../).
 
 ## Before you start
 

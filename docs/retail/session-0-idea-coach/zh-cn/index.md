@@ -6,15 +6,15 @@ lang: zh-Hans
 
 # Session 0 - Idea Coach（简体中文）
 
-[English](../en/index.md) \| [繁體中文](../zh-tw/index.md) \| **简体中文**
+[English](../en/) \| [繁體中文](../zh-tw/) \| **简体中文**
 
-[← 返回 Retail Labs](../../zh-cn/index.md)
+[← 返回 Retail Labs](../../zh-cn/)
 
 ## 关于本实验
 
 用 **Idea Coach** 推敲一项促销提案，预判反对意见，并面向两个不同团队介绍同一方案。**预计时间：20–25 分钟。**
 
-> Tailwind Traders 是虚构的健康与美容零售商。提案和全部业务细节均为虚构，仅供培训使用。请参阅[公司简介](../../zh-cn/index.md)。
+> Tailwind Traders 是虚构的健康与美容零售商。提案和全部业务细节均为虚构，仅供培训使用。请参阅[公司简介](../../zh-cn/)。
 
 ## 开始前准备
 

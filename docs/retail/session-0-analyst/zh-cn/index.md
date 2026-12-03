@@ -6,15 +6,15 @@ lang: zh-Hans
 
 # Session 0 - Analyst（简体中文）
 
-[English](../en/index.md) \| [繁體中文](../zh-tw/index.md) \| **简体中文**
+[English](../en/) \| [繁體中文](../zh-tw/) \| **简体中文**
 
-[← 返回 Retail Labs](../../zh-cn/index.md)
+[← 返回 Retail Labs](../../zh-cn/)
 
 ## 关于本实验
 
 使用 Microsoft 365 Copilot 的预建智能体 **Analyst** 分析顾客反馈、制作两张图表，并在 Excel 中核算关键数据。**预计时间：20–30 分钟。**
 
-> Tailwind Traders 是虚构的健康与美容零售商。所有数字和留言均为虚构，仅供培训使用。请参阅[公司简介](../../zh-cn/index.md)。
+> Tailwind Traders 是虚构的健康与美容零售商。所有数字和留言均为虚构，仅供培训使用。请参阅[公司简介](../../zh-cn/)。
 
 ## 开始前准备
 

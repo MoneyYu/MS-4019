@@ -6,15 +6,15 @@ lang: en
 
 # Session 0 - Writing Coach (English)
 
-**English** \| [繁體中文](../zh-tw/index.md) \| [简体中文](../zh-cn/index.md)
+**English** \| [繁體中文](../zh-tw/) \| [简体中文](../zh-cn/)
 
-[← Back to Retail Labs](../../index.md)
+[← Back to Retail Labs](../../)
 
 ## About this lab
 
 Use **Writing Coach** to rewrite a store manager notice and a member preview. Then check that the new wording fits each audience without changing the facts. **Estimated time: 25–30 minutes.**
 
-> Tailwind Traders is a fictional health and beauty retailer. The drafts are fictional and for training only. Do not send or publish them. See the [company introduction](../../index.md).
+> Tailwind Traders is a fictional health and beauty retailer. The drafts are fictional and for training only. Do not send or publish them. See the [company introduction](../../).
 
 ## Before you start
 
@@ -31,12 +31,14 @@ If you're not attaching the pack, copy this practice excerpt from Draft 1:
 
 ```text
 Draft 1 — Store manager campaign notice
+
 Subject: IMPORTANT EVERYONE READ THIS NOW
 
 Mega Sale starts soon. You must finish all displays by 09:00 and no coupons should be accepted unless approved. S06 and S07 had problems last time so be careful. Customers asking about pre-sale must be told something but we are still checking the exact wording. The list is on a shared file. Call Store Operations if there is a problem.
-
-This message needs a clear audience, calm tone, action checklist, escalation path and a firm reminder that Mega Sale runs 1–7 December.
 ```
+
+> [!NOTE]
+> **Document rewrite requirement — do not treat this as part of the source draft:** This message needs a clear audience, calm tone, action checklist, escalation path and a firm reminder that Mega Sale runs 1–7 December.
 
 ```text
 Rewrite Draft 1 for store managers. Use a clear subject, a calm opening and a short action checklist. Preserve Mega Sale Week on 1–7 December, the 09:00 display deadline, the approved-coupons-only instruction and Store Operations as the escalation contact. Ask managers to check the shared list and refer unresolved questions to Store Operations. Treat S06 and S07 as context without blaming either store. Early-access wording is pending; do not make up instructions, deadlines, or member terms. Return the draft only; do not send it.
@@ -50,10 +52,12 @@ If you're not attaching the pack, copy this practice excerpt from Draft 2:
 
 ```text
 Draft 2 — Tailwind Rewards member preview
-Mega Sale starts 1 December. Platinum members might get an early access window and pickup could be fast. Exclusions depend on the product, coupon and stock. Terms and conditions apply. We will update you soon.
 
-Rewrite this customer message in plain language. Preserve the fact that no eligibility, pickup promise or exclusion rule is final until the Campaign Manager approves it.
+Mega Sale starts 1 December. Platinum members might get an early access window and pickup could be fast. Exclusions depend on the product, coupon and stock. Terms and conditions apply. We will update you soon.
 ```
+
+> [!NOTE]
+> **Document rewrite requirement — do not treat this as part of the source draft:** Rewrite this customer message in plain language. Preserve the fact that no eligibility, pickup promise or exclusion rule is final until the Campaign Manager approves it.
 
 ```text
 Rewrite Draft 2 in plain language for Tailwind Rewards members. Keep Mega Sale Week on 1–7 December. Make it clear that eligibility (including any Platinum early access), pickup promises and exclusions are still pending. Remove jargon; do not add a pickup window, discount, stock guarantee, coupon commitment, or date for a future update. After the member copy, add a separate internal note saying not to publish until the Campaign Manager has approved eligibility, pickup promises and exclusions.

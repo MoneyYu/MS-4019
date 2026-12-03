@@ -6,15 +6,15 @@ lang: zh-Hant
 
 # Session 0 - Researcher（繁體中文）
 
-[English](../en/index.md) \| **繁體中文** \| [简体中文](../zh-cn/index.md)
+[English](../en/) \| **繁體中文** \| [简体中文](../zh-cn/)
 
-[← 返回 Retail Labs](../../zh-tw/index.md)
+[← 返回 Retail Labs](../../zh-tw/)
 
 ## 關於本實驗
 
 使用 Microsoft 365 Copilot 的預建智慧體 **Researcher** 產出附引文的完整報告，先在不分享畫面的情況下核對來源，再將修正後的報告濃縮成一頁決策簡報。**預估時間：25–35 分鐘。**
 
-> Tailwind Traders 是虛構的健康與美容零售商。簡報包與附錄的基準案例皆為虛構，僅供培訓使用。請參閱[公司簡介](../../zh-tw/index.md)。
+> Tailwind Traders 是虛構的健康與美容零售商。簡報包與附錄的基準案例皆為虛構，僅供培訓使用。請參閱[公司簡介](../../zh-tw/)。
 
 ## 開始前準備
 

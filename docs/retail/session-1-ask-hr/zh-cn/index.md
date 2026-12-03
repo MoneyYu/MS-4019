@@ -1,20 +1,18 @@
 ---
 layout: default
 title: Session 1 - Ask HR（简体中文）
-lang: zh-Hans
 ---
 
 # Session 1 - Ask HR（简体中文）
 
-[English](../en/index.md) \| [繁體中文](../zh-tw/index.md) \| **简体中文**
+[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
 
-[← 返回 Retail Labs](../../zh-cn/index.md)
 
 ## 关于本实验
 
 你将在 **Tailwind Traders**（一家模拟的健康与美容零售商）中完成本实验。
 
-> Tailwind Traders 是虚构公司。请先阅读[公司简介](../../zh-cn/index.md)。
+> Tailwind Traders 是虚构公司。请先阅读[公司简介](../../index.md)。
 
 在本实验中，你会先用自然语言描述来创建 **Ask HR** 智能体，让它回答员工请假与福利问题；然后再通过 **skill（技能）** 为它新增能力：按规则预检并起草请假申请。
 

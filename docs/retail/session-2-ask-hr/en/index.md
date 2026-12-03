@@ -1,14 +1,12 @@
 ---
 layout: default
 title: Session 2 - Ask HR (English)
-lang: en
 ---
 
 # Session 2 - Ask HR (English)
 
-**English** \| [繁體中文](../zh-tw/index.md) \| [简体中文](../zh-cn/index.md)
+[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
 
-[← Back to Retail Labs](../../index.md)
 
 ## About this lab
 

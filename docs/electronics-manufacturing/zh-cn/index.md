@@ -5,9 +5,9 @@ lang: zh-Hans
 
 # Tailwind Traders 电子制造业 Labs（简体中文）
 
-[English](../index.md) \| [繁體中文](../zh-tw/index.md) \| **简体中文**
+[English](../) \| [繁體中文](../zh-tw/) \| **简体中文**
 
-[← 返回 MS-4019 实作 Lab 首页](../../zh-cn/index.md)
+[← 返回 MS-4019 实作 Lab 首页](../../zh-cn/)
 
 欢迎使用 **Tailwind Traders Electronics Manufacturing Labs**。这组 Lab 以虚构的全球电子制造／EMS-ODM 公司为背景，先使用 Microsoft 365 Copilot 的 5 个 M02 预建智能体分析供应商、研究量产筹备、优化提示词、压力测试提案并改进沟通；接着使用 Agent Builder 建立可回答人事问题、分析产线数据并生成固定格式每日快报的智能体。全程无需编写代码。
 
@@ -29,23 +29,23 @@ Tailwind Traders 在桃园、新竹、高雄与槟城设有 4 座 Final Assembly
 
 | Agent | Electronics Manufacturing 场景 | Lab |
 |---|---|---|
-| Analyst | 分析 4 座 FATP 工厂、10 家供应商的 360 条 Q3 IQC 与 OTD 审核 | [开启](../session-0-analyst/zh-cn/index.md) |
-| Researcher | 汇总 AI 服务器／汽车电子量产筹备、供应商风险与公开趋势 | [开启](../session-0-researcher/zh-cn/index.md) |
-| Prompt Coach | 将夜班交接与供应商议题改写为可执行、可验证的提示词 | [开启](../session-0-prompt-coach/zh-cn/index.md) |
-| Idea Coach | 压力测试 TW-C2／MY-P4 AOI 与快速换线试点 | [开启](../session-0-idea-coach/zh-cn/index.md) |
-| Writing Coach | 改写 Tier-1 客户排程通知与跨厂换线备忘录 | [开启](../session-0-writing-coach/zh-cn/index.md) |
+| Analyst | 分析 4 座 FATP 工厂、10 家供应商的 360 条 Q3 IQC 与 OTD 审核 | [开启](../session-0-analyst/zh-cn/) |
+| Researcher | 汇总 AI 服务器／汽车电子量产筹备、供应商风险与公开趋势 | [开启](../session-0-researcher/zh-cn/) |
+| Prompt Coach | 将夜班交接与供应商议题改写为可执行、可验证的提示词 | [开启](../session-0-prompt-coach/zh-cn/) |
+| Idea Coach | 压力测试 TW-C2／MY-P4 AOI 与快速换线试点 | [开启](../session-0-idea-coach/zh-cn/) |
+| Writing Coach | 改写 Tier-1 客户排程通知与跨厂换线备忘录 | [开启](../session-0-writing-coach/zh-cn/) |
 
 ## Session 1 - Agent Builder
 
 ### Ask HR
 
-- [开启 Lab](../session-1-ask-hr/zh-cn/index.md)
+- [开启 Lab](../session-1-ask-hr/zh-cn/)
 - 建立只根据《员工休假与福利指南》回答的人事智能体。
 - 添加 Leave request drafter skill，预检通知期、班次与 Peak Shipment 休假限制。
 
 ### Factory Performance Analyst
 
-- [开启 Lab](../session-1-factory-performance-analyst/zh-cn/index.md)
+- [开启 Lab](../session-1-factory-performance-analyst/zh-cn/)
 - 分析包含 2,800 条、50 个 SKU 的 7 日量产数据。
 - 比较内置 Analyst、自定义智能体，以及智能体 + 固定格式 Skill。
 

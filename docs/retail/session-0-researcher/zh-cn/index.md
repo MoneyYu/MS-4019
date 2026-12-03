@@ -6,15 +6,15 @@ lang: zh-Hans
 
 # Session 0 - Researcher（简体中文）
 
-[English](../en/index.md) \| [繁體中文](../zh-tw/index.md) \| **简体中文**
+[English](../en/) \| [繁體中文](../zh-tw/) \| **简体中文**
 
-[← 返回 Retail Labs](../../zh-cn/index.md)
+[← 返回 Retail Labs](../../zh-cn/)
 
 ## 关于本实验
 
 使用 Microsoft 365 Copilot 的预建智能体 **Researcher** 撰写带引用的完整报告。先在不共享屏幕的情况下核对来源，再把修正后的报告浓缩成一页决策简报。**预计时间：25–35 分钟。**
 
-> Tailwind Traders 是虚构的健康与美容零售商。简报及附录中的基准案例均为虚构，仅供培训使用。请参阅[公司简介](../../zh-cn/index.md)。
+> Tailwind Traders 是虚构的健康与美容零售商。简报及附录中的基准案例均为虚构，仅供培训使用。请参阅[公司简介](../../zh-cn/)。
 
 ## 开始前准备
 

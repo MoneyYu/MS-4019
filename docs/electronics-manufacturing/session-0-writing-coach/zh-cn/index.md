@@ -6,15 +6,15 @@ lang: zh-Hans
 
 # Session 0 - Writing Coach（简体中文）
 
-[English](../en/index.md) \| [繁體中文](../zh-tw/index.md) \| **简体中文**
+[English](../en/) \| [繁體中文](../zh-tw/) \| **简体中文**
 
-[← 返回电子制造业 Labs](../../zh-cn/index.md)
+[← 返回电子制造业 Labs](../../zh-cn/)
 
 ## 关于本实验
 
 用 **Writing Coach** 修改两份工厂沟通草稿，形成面向客户的通知、面向主管的检查清单和面向运营副总裁的摘要。预计 **25–30 分钟**。
 
-> Tailwind Traders、产品和草稿均为虚构，仅供培训使用。请勿上传真实客户沟通记录。参见[电子制造业场景](../../zh-cn/index.md)。
+> Tailwind Traders、产品和草稿均为虚构，仅供培训使用。请勿上传真实客户沟通记录。参见[电子制造业场景](../../zh-cn/)。
 
 ## 开始前准备
 

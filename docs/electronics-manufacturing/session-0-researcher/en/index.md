@@ -6,15 +6,15 @@ lang: en
 
 # Session 0 - Researcher (English)
 
-**English** \| [繁體中文](../zh-tw/index.md) \| [简体中文](../zh-cn/index.md)
+**English** \| [繁體中文](../zh-tw/) \| [简体中文](../zh-cn/)
 
-[← Back to Electronics Manufacturing Labs](../../index.md)
+[← Back to Electronics Manufacturing Labs](../../)
 
 ## About this lab
 
 Use **Researcher** in Microsoft 365 Copilot to turn a five-page briefing pack into a cited ramp-readiness report, then edit it down to one page. Allow **25–35 minutes**.
 
-> Tailwind Traders, its plants and the data in the PDF are fictional and for training only. Do not attach real company data. See the [electronics manufacturing scenario](../../index.md).
+> Tailwind Traders, its plants and the data in the PDF are fictional and for training only. Do not attach real company data. See the [electronics manufacturing scenario](../../).
 
 ## Before you start
 

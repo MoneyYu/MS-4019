@@ -1,17 +1,20 @@
 ---
-layout: default
 title: Session 2 - Ask HR
-lang: en
 ---
 
 # Session 2 - Ask HR
 
-[English](en/index.md) \| [繁體中文](zh-tw/index.md) \| [简体中文](zh-cn/index.md)
+[← Back to home](../index.md)
 
-[English: back to Retail Labs](../index.md) · [繁體中文：返回 Retail Labs](../zh-tw/index.md) · [简体中文：返回 Retail Labs](../zh-cn/index.md)
+In this lab, you design a guided process that collects leave details, checks policy rules, and produces a consistent pre-check outcome.
 
-Choose a language above to open the full lab instructions.
+## What you'll do
 
-請選擇上方語言，開啟完整實作步驟。
+- Create and configure Ask HR in Copilot Studio
+- Build a topic that collects leave request inputs
+- Apply date calculations and policy checks in the flow
 
-请选择上方语言，开启完整实作步骤。
+## Language
+
+| [English](en/index.md) | [简体中文](zh-cn/index.md) | [繁體中文](zh-tw/index.md) |
+|---|---|---|

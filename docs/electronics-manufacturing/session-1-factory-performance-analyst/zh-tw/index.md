@@ -1,20 +1,15 @@
 ---
 layout: default
 title: Session 1 - Factory Performance Analyst（繁體中文）
-lang: zh-Hant
 ---
 
 # Session 1 - Factory Performance Analyst（繁體中文）
 
-[English](../en/index.md) \| **繁體中文** \| [简体中文](../zh-cn/index.md)
-
-[← 返回電子製造業 Labs](../../zh-tw/index.md)
+[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
 
 ## 關於本實驗
 
 你將在 **Tailwind Traders**（虛構電子製造／EMS-ODM 公司）用同一份 2,800 筆量產資料完成三輪分析：
-
-> Tailwind Traders 為虛構訓練公司。請參閱[電子製造業情境](../../zh-tw/index.md)。
 
 1. **Round 1：**Microsoft 365 Copilot 內建的 **Analyst**
 2. **Round 2：**建立自訂 **Factory Performance Analyst**，固定 Tailwind Traders 的業務規則

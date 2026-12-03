@@ -1,17 +1,21 @@
 ---
-layout: default
 title: Session 1 - Ask HR
-lang: en
 ---
 
 # Session 1 - Ask HR
 
-[English](en/index.md) \| [繁體中文](zh-tw/index.md) \| [简体中文](zh-cn/index.md)
+[← Back to Electronics Manufacturing home](../index.md)
 
-[English: back to Electronics Manufacturing Labs](../index.md) · [繁體中文：返回 電子製造業 Labs](../zh-tw/index.md) · [简体中文：返回 电子制造业 Labs](../zh-cn/index.md)
+Build an Ask HR agent that answers leave, shift and employee-benefit questions from a 7-page manufacturing HR guide, then add a reusable skill for leave-request pre-checks.
 
-Choose a language above to open the full lab instructions.
+## What you'll do
 
-請選擇上方語言，開啟完整實作步驟。
+- Create Ask HR in Agent Builder
+- Ground answers in the localized employee guide
+- Test factual, clarification and privacy questions
+- Describe and upload a leave-request drafting skill
 
-请选择上方语言，开启完整实作步骤。
+## Language
+
+| [English](en/index.md) | [简体中文](zh-cn/index.md) | [繁體中文](zh-tw/index.md) |
+|---|---|---|

@@ -5,16 +5,11 @@ lang: zh-Hant
 
 # 以 Microsoft 365 Copilot 建立自己的智慧體
 
-[English](../index.md) \| **繁體中文** \| [简体中文](../zh-cn/index.md)
+[English](../) \| **繁體中文** \| [简体中文](../zh-cn/)
 
-[← 返回 MS-4019 實作 Lab 首頁](../../zh-tw/index.md)
+[← 返回 MS-4019 實作 Lab 首頁](../../zh-tw/)
 
 歡迎！在這組實作 Lab 中，你會為虛構的健康與美容零售商 Tailwind Traders 建立 AI 智慧體。
-
-> [!NOTE]
-> 本 Retail 軌道的 Session 1 與 Session 2 內容複製自 [kristenchan/Agent-Retail](https://github.com/kristenchan/Agent-Retail) 的 commit [`8ff3780634b7e776f39360eb6f8904806a47b842`](https://github.com/kristenchan/Agent-Retail/commit/8ff3780634b7e776f39360eb6f8904806a47b842)。本 repo 已取得原作者授權；內部 Markdown 連結已配合 GitHub 與未來 Jekyll 網站調整，原始 Session 1 與 Session 2 二進位教材逐位元保持不變。
->
-> **Session 0 - Prebuilt Agents** 是本 repo 為 MS-4019 M02 學習目標新增的原創延伸內容。它採用獨立的 Retail 情境與新產生的資產，不會取代或修改上方授權的 Session 1 與 Session 2。
 
 - **Session 0 - Prebuilt Agents：**使用虛構的 Tailwind Traders Retail 任務練習 Analyst、Researcher、Prompt Coach、Idea Coach 與 Writing Coach。
 - **Session 1 - Agent Builder：**不需撰寫程式，即可建立可回答問題、分析資料，並能以 skill 擴充的智慧體。
@@ -82,11 +77,11 @@ Tailwind Traders 是一家經營實體門市與線上商店的健康與美容零
 
 | Agent | Retail 情境 | Lab |
 |---|---|---|
-| Analyst | 分析 360 筆 Tailwind Rewards 問卷、取貨延遲與通路滿意度 | [開啟](../session-0-analyst/zh-tw/index.md) |
-| Researcher | 依虛構內部資料與外部趨勢研究，產出附引用的 Mega Sale 全通路整備簡報 | [開啟](../session-0-researcher/zh-tw/index.md) |
-| Prompt Coach | 將模糊的門市營運需求改寫成可重複使用且可驗證的提示 | [開啟](../session-0-prompt-coach/zh-tw/index.md) |
-| Idea Coach | 壓力測試白金會員預售與兩小時取貨提案 | [開啟](../session-0-idea-coach/zh-tw/index.md) |
-| Writing Coach | 修訂門市經理公告與 Tailwind Rewards 會員預告 | [開啟](../session-0-writing-coach/zh-tw/index.md) |
+| Analyst | 分析 360 筆 Tailwind Rewards 問卷、取貨延遲與通路滿意度 | [開啟](../session-0-analyst/zh-tw/) |
+| Researcher | 依虛構內部資料與外部趨勢研究，產出附引用的 Mega Sale 全通路整備簡報 | [開啟](../session-0-researcher/zh-tw/) |
+| Prompt Coach | 將模糊的門市營運需求改寫成可重複使用且可驗證的提示 | [開啟](../session-0-prompt-coach/zh-tw/) |
+| Idea Coach | 壓力測試白金會員預售與兩小時取貨提案 | [開啟](../session-0-idea-coach/zh-tw/) |
+| Writing Coach | 修訂門市經理公告與 Tailwind Rewards 會員預告 | [開啟](../session-0-writing-coach/zh-tw/) |
 
 每個 Session 0 頁面都包含 Agent 不可用時的備援步驟。
 
@@ -94,7 +89,7 @@ Tailwind Traders 是一家經營實體門市與線上商店的健康與美容零
 
 ### Session 1 - Agent Builder（Ask HR）
 
-- [前往 Lab](../session-1-ask-hr/zh-tw/index.md)
+- [前往 Lab](../session-1-ask-hr/zh-tw/)
 
 **情境**
 
@@ -122,7 +117,7 @@ Mega Sale Week 前後問題更集中，HR 會聽到來自各部門的相同提�
 
 ### Session 1 - Agent Builder（Sale Performance Analyst）
 
-- [前往 Lab](../session-1-sale-performance-analyst/zh-tw/index.md)
+- [前往 Lab](../session-1-sale-performance-analyst/zh-tw/)
 
 **情境**
 
@@ -152,7 +147,7 @@ Microsoft 365 Copilot 已內建 Analyst。此 Lab 會用同一份檔案進行三
 
 ### Session 2 - Copilot Studio（Ask HR）
 
-- [前往 Lab](../session-2-ask-hr/zh-tw/index.md)
+- [前往 Lab](../session-2-ask-hr/zh-tw/)
 
 **情境**
 
@@ -174,7 +169,7 @@ Microsoft 365 Copilot 已內建 Analyst。此 Lab 會用同一份檔案進行三
 
 ### Session 2 - Copilot Studio（Mega Sale Assistant）
 
-- [前往 Lab](../session-2-mega-sale-assistant/zh-tw/index.md)
+- [前往 Lab](../session-2-mega-sale-assistant/zh-tw/)
 
 **情境**
 

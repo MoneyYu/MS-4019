@@ -1,20 +1,15 @@
 ---
 layout: default
 title: Session 1 - Factory Performance Analyst (English)
-lang: en
 ---
 
 # Session 1 - Factory Performance Analyst (English)
 
-**English** \| [繁體中文](../zh-tw/index.md) \| [简体中文](../zh-cn/index.md)
-
-[← Back to Electronics Manufacturing Labs](../../index.md)
+[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
 
 ## About this lab
 
 You analyze the same 2,800-row production workbook three ways for fictional **Tailwind Traders**:
-
-> Tailwind Traders is fictional and used for training only. Read the [electronics manufacturing scenario](../../index.md).
 
 1. **Round 1:** Use the built-in **Analyst**
 2. **Round 2:** Build your own **Factory Performance Analyst** with Tailwind Traders rules
