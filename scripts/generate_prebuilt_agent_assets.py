@@ -31,6 +31,7 @@ import pypdfium2
 import reportlab
 from docx import Document
 from docx.enum.text import WD_BREAK
+from docx.oxml.ns import qn
 from docx.shared import Inches, Pt
 from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Alignment, Font, PatternFill
@@ -1283,15 +1284,16 @@ def _validate_docx(output_path: Path, track: str, language: str) -> None:
     document = Document(output_path)
     content = DOCX_CONTENT[track][language]
     paragraphs = list(document.paragraphs)
-    page_break_indexes = [
-        index
+    page_breaks = [
+        (index, page_break)
         for index, paragraph in enumerate(paragraphs)
-        if b'w:type="page"' in paragraph._p.xml.encode("utf-8")
+        for page_break in paragraph._p.iter(qn("w:br"))
+        if page_break.get(qn("w:type")) == "page"
     ]
-    if len(page_break_indexes) != 1:
+    if len(page_breaks) != 1:
         raise AssertionError(f"{output_path} must contain exactly one explicit page break")
 
-    page_break_index = page_break_indexes[0]
+    page_break_index, _ = page_breaks[0]
     first_page = paragraphs[:page_break_index]
     second_page = paragraphs[page_break_index + 1 :]
 

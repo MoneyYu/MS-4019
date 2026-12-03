@@ -6,15 +6,15 @@ lang: en
 
 # Session 0 - Prompt Coach (English)
 
-**English** \| [繁體中文](../zh-tw/index.md) \| [简体中文](../zh-cn/index.md)
+**English** \| [繁體中文](../zh-tw/) \| [简体中文](../zh-cn/)
 
-[← Back to Retail Labs](../../index.md)
+[← Back to Retail Labs](../../)
 
 ## About this lab
 
 Use **Prompt Coach** to improve a vague request, then test the original and revised prompts in **Copilot Chat**. Practice rewriting two more prompts without running them. Prompt Coach helps write prompts; it does not analyze the notes for you. **Estimated time: 20–30 minutes.**
 
-> Tailwind Traders is a fictional health and beauty retailer. The notes below are fictional and for training only. See the [company introduction](../../index.md).
+> Tailwind Traders is a fictional health and beauty retailer. The notes below are fictional and for training only. See the [company introduction](../../).
 
 ## Before you start
 

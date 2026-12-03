@@ -6,15 +6,15 @@ lang: zh-Hant
 
 # Session 0 - Idea Coach（繁體中文）
 
-[English](../en/index.md) \| **繁體中文** \| [简体中文](../zh-cn/index.md)
+[English](../en/) \| **繁體中文** \| [简体中文](../zh-cn/)
 
-[← 返回 Retail Labs](../../zh-tw/index.md)
+[← 返回 Retail Labs](../../zh-tw/)
 
 ## 關於本實驗
 
 使用 **Idea Coach** 檢視促銷提案、預想反對意見，再針對兩個不同團隊說明同一份提案。**預估時間：20–25 分鐘。**
 
-> Tailwind Traders 是虛構的健康與美容零售商。提案與業務細節皆為虛構，僅供培訓使用。請參閱[公司簡介](../../zh-tw/index.md)。
+> Tailwind Traders 是虛構的健康與美容零售商。提案與業務細節皆為虛構，僅供培訓使用。請參閱[公司簡介](../../zh-tw/)。
 
 ## 開始前準備
 

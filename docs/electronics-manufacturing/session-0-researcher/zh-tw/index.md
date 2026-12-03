@@ -6,15 +6,15 @@ lang: zh-Hant
 
 # Session 0 - Researcher（繁體中文）
 
-[English](../en/index.md) \| **繁體中文** \| [简体中文](../zh-cn/index.md)
+[English](../en/) \| **繁體中文** \| [简体中文](../zh-cn/)
 
-[← 返回電子製造業 Labs](../../zh-tw/index.md)
+[← 返回電子製造業 Labs](../../zh-tw/)
 
 ## 關於本實驗
 
 使用 Microsoft 365 Copilot 的 **Researcher**，把五頁簡報整理成有引據的量產整備報告，再濃縮成一頁。預估 **25–35 分鐘**。
 
-> Tailwind Traders、廠區及 PDF 資料皆為虛構，僅供訓練使用。請勿附上真實公司資料。請參考[電子製造業情境](../../zh-tw/index.md)。
+> Tailwind Traders、廠區及 PDF 資料皆為虛構，僅供訓練使用。請勿附上真實公司資料。請參考[電子製造業情境](../../zh-tw/)。
 
 ## 開始前準備
 

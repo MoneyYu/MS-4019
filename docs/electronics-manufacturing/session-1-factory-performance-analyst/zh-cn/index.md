@@ -1,20 +1,15 @@
 ---
 layout: default
 title: Session 1 - Factory Performance Analyst（简体中文）
-lang: zh-Hans
 ---
 
 # Session 1 - Factory Performance Analyst（简体中文）
 
-[English](../en/index.md) \| [繁體中文](../zh-tw/index.md) \| **简体中文**
-
-[← 返回电子制造业 Labs](../../zh-cn/index.md)
+[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
 
 ## 关于本实验
 
 你将在 **Tailwind Traders**（虚构电子制造／EMS-ODM 公司）中，用同一份 2,800 行量产数据完成三轮分析：
-
-> Tailwind Traders 为虚构培训公司。请参阅[电子制造业场景](../../zh-cn/index.md)。
 
 1. **Round 1：**Microsoft 365 Copilot 内置 **Analyst**
 2. **Round 2：**自建 **Factory Performance Analyst**，固定 Tailwind Traders 业务规则

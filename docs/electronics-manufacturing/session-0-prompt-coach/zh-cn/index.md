@@ -6,15 +6,15 @@ lang: zh-Hans
 
 # Session 0 - Prompt Coach（简体中文）
 
-[English](../en/index.md) \| [繁體中文](../zh-tw/index.md) \| **简体中文**
+[English](../en/) \| [繁體中文](../zh-tw/) \| **简体中文**
 
-[← 返回电子制造业 Labs](../../zh-cn/index.md)
+[← 返回电子制造业 Labs](../../zh-cn/)
 
 ## 关于本实验
 
 用 **Prompt Coach** 改进交接提示词，再在 **Copilot Chat** 中对照测试改进前后的效果。预计 **20–30 分钟**，无需下载。
 
-> Tailwind Traders 及夜班交接记录均为虚构，仅供培训使用。请勿粘贴真实排班或交班记录。参见[电子制造业场景](../../zh-cn/index.md)。
+> Tailwind Traders 及夜班交接记录均为虚构，仅供培训使用。请勿粘贴真实排班或交班记录。参见[电子制造业场景](../../zh-cn/)。
 
 ## 开始前准备
 

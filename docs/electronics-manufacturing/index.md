@@ -5,9 +5,9 @@ lang: en
 
 # Tailwind Traders Electronics Manufacturing Labs
 
-**English** \| [繁體中文](zh-tw/index.md) \| [简体中文](zh-cn/index.md)
+**English** \| [繁體中文](zh-tw/) \| [简体中文](zh-cn/)
 
-[← Back to the MS-4019 Lab hub](../index.md)
+[← Back to the MS-4019 Lab hub](../)
 
 Welcome to **Tailwind Traders Electronics Manufacturing Labs**. This track uses a fictional global electronics manufacturing and EMS-ODM company. First, use the five M02 prebuilt agents in Microsoft 365 Copilot to analyze suppliers, research ramp readiness, improve prompts, stress-test proposals, and refine communications. Then use Agent Builder to build agents that answer HR questions, analyze line-performance data, and produce a fixed-format daily report. No coding is required.
 
@@ -29,23 +29,23 @@ During this peak period, production, supply chain, quality engineering, industri
 
 | Agent | Electronics Manufacturing scenario | Lab |
 |---|---|---|
-| Analyst | Analyze 360 Q3 IQC and OTD audits across four FATP plants and ten suppliers | [Open](session-0-analyst/en/index.md) |
-| Researcher | Build a cited readiness brief for AI-server and automotive-electronics ramp-up, supplier risk, and public trends | [Open](session-0-researcher/en/index.md) |
-| Prompt Coach | Turn night-shift handoff and supplier issues into actionable, testable prompts | [Open](session-0-prompt-coach/en/index.md) |
-| Idea Coach | Stress-test an AOI and rapid-changeover pilot for TW-C2 and MY-P4 | [Open](session-0-idea-coach/en/index.md) |
-| Writing Coach | Rewrite a Tier-1 customer schedule notice and a cross-plant changeover memo | [Open](session-0-writing-coach/en/index.md) |
+| Analyst | Analyze 360 Q3 IQC and OTD audits across four FATP plants and ten suppliers | [Open](session-0-analyst/en/) |
+| Researcher | Build a cited readiness brief for AI-server and automotive-electronics ramp-up, supplier risk, and public trends | [Open](session-0-researcher/en/) |
+| Prompt Coach | Turn night-shift handoff and supplier issues into actionable, testable prompts | [Open](session-0-prompt-coach/en/) |
+| Idea Coach | Stress-test an AOI and rapid-changeover pilot for TW-C2 and MY-P4 | [Open](session-0-idea-coach/en/) |
+| Writing Coach | Rewrite a Tier-1 customer schedule notice and a cross-plant changeover memo | [Open](session-0-writing-coach/en/) |
 
 ## Session 1 - Agent Builder
 
 ### Ask HR
 
-- [Open the lab](session-1-ask-hr/en/index.md)
+- [Open the lab](session-1-ask-hr/en/)
 - Build an HR agent that answers only from the Employee Leave & Benefits Guide.
 - Add a leave-request-drafter skill to pre-check notice periods, shift patterns, and Peak Shipment leave restrictions.
 
 ### Factory Performance Analyst
 
-- [Open the lab](session-1-factory-performance-analyst/en/index.md)
+- [Open the lab](session-1-factory-performance-analyst/en/)
 - Analyze seven days of production data containing 2,800 rows and 50 SKUs.
 - Compare the built-in Analyst, a custom agent, and an agent plus a fixed-format skill.
 

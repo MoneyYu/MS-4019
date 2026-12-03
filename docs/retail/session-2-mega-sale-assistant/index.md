@@ -1,17 +1,20 @@
 ---
-layout: default
 title: Session 2 - Mega Sale Assistant
-lang: en
 ---
 
 # Session 2 - Mega Sale Assistant
 
-[English](en/index.md) \| [繁體中文](zh-tw/index.md) \| [简体中文](zh-cn/index.md)
+[← Back to home](../index.md)
 
-[English: back to Retail Labs](../index.md) · [繁體中文：返回 Retail Labs](../zh-tw/index.md) · [简体中文：返回 Retail Labs](../zh-cn/index.md)
+In this lab, you create a process-driven assistant that answers sale questions and captures store issues in a structured flow.
 
-Choose a language above to open the full lab instructions.
+## What you'll do
 
-請選擇上方語言，開啟完整實作步驟。
+- Create and configure Mega Sale Assistant in Copilot Studio
+- Add and use official sale documents as knowledge sources
+- Build a store-issue reporting flow with rule-based handling
 
-请选择上方语言，开启完整实作步骤。
+## Language
+
+| [English](en/index.md) | [简体中文](zh-cn/index.md) | [繁體中文](zh-tw/index.md) |
+|---|---|---|

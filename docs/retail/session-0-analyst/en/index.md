@@ -6,15 +6,15 @@ lang: en
 
 # Session 0 - Analyst (English)
 
-**English** \| [繁體中文](../zh-tw/index.md) \| [简体中文](../zh-cn/index.md)
+**English** \| [繁體中文](../zh-tw/) \| [简体中文](../zh-cn/)
 
-[← Back to Retail Labs](../../index.md)
+[← Back to Retail Labs](../../)
 
 ## About this lab
 
 Use the prebuilt **Analyst** agent in Microsoft 365 Copilot to explore customer feedback, create two charts, and verify key numbers in Excel. **Estimated time: 20–30 minutes.**
 
-> Tailwind Traders is a fictional health and beauty retailer. All figures and comments are fictional and for training only. See the [company introduction](../../index.md).
+> Tailwind Traders is a fictional health and beauty retailer. All figures and comments are fictional and for training only. See the [company introduction](../../).
 
 ## Before you start
 

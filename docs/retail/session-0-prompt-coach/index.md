@@ -6,9 +6,15 @@ lang: en
 
 # Session 0 - Prompt Coach
 
-[English](en/index.md) \| [繁體中文](zh-tw/index.md) \| [简体中文](zh-cn/index.md)
+[English](en/) \| [繁體中文](zh-tw/) \| [简体中文](zh-cn/)
 
-[English: back to Retail Labs](../index.md) · [繁體中文：返回 Retail Labs](../zh-tw/index.md) · [简体中文：返回 Retail Labs](../zh-cn/index.md)
+[English: back to Retail Labs](../) · [繁體中文：返回 Retail Labs](../zh-tw/) · [简体中文：返回 Retail Labs](../zh-cn/)
+
+## What you'll do
+
+- Improve a vague store-operations prompt with Goal, Context, Source, Format, and Constraints.
+- Compare two Copilot Chat responses that use the same fictional readiness notes.
+- Review two reusable prompts for loyalty analysis and a store-manager weekly report.
 
 Choose a language above to open the full lab instructions.
 

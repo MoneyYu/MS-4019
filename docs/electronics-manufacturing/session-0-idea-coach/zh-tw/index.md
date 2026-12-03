@@ -6,15 +6,15 @@ lang: zh-Hant
 
 # Session 0 - Idea Coach（繁體中文）
 
-[English](../en/index.md) \| **繁體中文** \| [简体中文](../zh-cn/index.md)
+[English](../en/) \| **繁體中文** \| [简体中文](../zh-cn/)
 
-[← 返回電子製造業 Labs](../../zh-tw/index.md)
+[← 返回電子製造業 Labs](../../zh-tw/)
 
 ## 關於本實驗
 
 用 **Idea Coach** 找出跨廠試點提案的盲點，再分別向現場與主管說明待決事項。預估 **20–25 分鐘**，不需下載檔案。
 
-> Tailwind Traders 與本試點提案皆為虛構，僅供訓練使用。請勿貼上實際產線、供應商或財務資訊。請參考[電子製造業情境](../../zh-tw/index.md)。
+> Tailwind Traders 與本試點提案皆為虛構，僅供訓練使用。請勿貼上實際產線、供應商或財務資訊。請參考[電子製造業情境](../../zh-tw/)。
 
 ## 開始前準備
 

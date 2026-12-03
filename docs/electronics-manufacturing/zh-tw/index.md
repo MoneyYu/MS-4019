@@ -5,9 +5,9 @@ lang: zh-Hant
 
 # Tailwind Traders 電子製造業 Labs（繁體中文）
 
-[English](../index.md) \| **繁體中文** \| [简体中文](../zh-cn/index.md)
+[English](../) \| **繁體中文** \| [简体中文](../zh-cn/)
 
-[← 返回 MS-4019 實作 Lab 首頁](../../zh-tw/index.md)
+[← 返回 MS-4019 實作 Lab 首頁](../../zh-tw/)
 
 歡迎使用 **Tailwind Traders Electronics Manufacturing Labs**。這組 Lab 以虛構的全球電子製造／EMS-ODM 公司為背景，先使用 Microsoft 365 Copilot 的 5 個 M02 內建 Agent 分析供應商、研究量產整備、優化提示、壓力測試提案並改善溝通；接著使用 Agent Builder 建立可回答人資問題、分析產線數據並產出固定格式每日快報的智慧體。全程不需要撰寫程式。
 
@@ -29,23 +29,23 @@ Tailwind Traders 在桃園、新竹、高雄與檳城設有 4 座 Final Assembly
 
 | Agent | Electronics Manufacturing 情境 | Lab |
 |---|---|---|
-| Analyst | 分析 4 座 FATP 廠、10 家供應商的 360 筆 Q3 IQC 與 OTD 稽核 | [開啟](../session-0-analyst/zh-tw/index.md) |
-| Researcher | 彙整 AI 伺服器／車用電子量產整備、供應商風險與公開趨勢 | [開啟](../session-0-researcher/zh-tw/index.md) |
-| Prompt Coach | 將夜班交接與供應商議題改寫為可執行、可驗證的提示 | [開啟](../session-0-prompt-coach/zh-tw/index.md) |
-| Idea Coach | 壓力測試 TW-C2／MY-P4 AOI 與快速換線試點 | [開啟](../session-0-idea-coach/zh-tw/index.md) |
-| Writing Coach | 改寫 Tier-1 客戶排程通知與跨廠換線備忘錄 | [開啟](../session-0-writing-coach/zh-tw/index.md) |
+| Analyst | 分析 4 座 FATP 廠、10 家供應商的 360 筆 Q3 IQC 與 OTD 稽核 | [開啟](../session-0-analyst/zh-tw/) |
+| Researcher | 彙整 AI 伺服器／車用電子量產整備、供應商風險與公開趨勢 | [開啟](../session-0-researcher/zh-tw/) |
+| Prompt Coach | 將夜班交接與供應商議題改寫為可執行、可驗證的提示 | [開啟](../session-0-prompt-coach/zh-tw/) |
+| Idea Coach | 壓力測試 TW-C2／MY-P4 AOI 與快速換線試點 | [開啟](../session-0-idea-coach/zh-tw/) |
+| Writing Coach | 改寫 Tier-1 客戶排程通知與跨廠換線備忘錄 | [開啟](../session-0-writing-coach/zh-tw/) |
 
 ## Session 1 - Agent Builder
 
 ### Ask HR
 
-- [開啟 Lab](../session-1-ask-hr/zh-tw/index.md)
+- [開啟 Lab](../session-1-ask-hr/zh-tw/)
 - 建立只依《員工請假與福利指南》回答的人資智慧體。
 - 新增 Leave request drafter skill，預檢通知期、輪班與 Peak Shipment 請假限制。
 
 ### Factory Performance Analyst
 
-- [開啟 Lab](../session-1-factory-performance-analyst/zh-tw/index.md)
+- [開啟 Lab](../session-1-factory-performance-analyst/zh-tw/)
 - 分析包含 2,800 筆、50 個 SKU 的 7 日量產資料。
 - 比較內建 Analyst、自訂 Agent，以及 Agent + 固定格式 Skill。
 

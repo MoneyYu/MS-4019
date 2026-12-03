@@ -6,15 +6,15 @@ lang: zh-Hans
 
 # Session 0 - Idea Coach（简体中文）
 
-[English](../en/index.md) \| [繁體中文](../zh-tw/index.md) \| **简体中文**
+[English](../en/) \| [繁體中文](../zh-tw/) \| **简体中文**
 
-[← 返回电子制造业 Labs](../../zh-cn/index.md)
+[← 返回电子制造业 Labs](../../zh-cn/)
 
 ## 关于本实验
 
 用 **Idea Coach** 检查两厂试点方案的薄弱之处，再面向不同读者说明需要作出的决定。预计 **20–25 分钟**，无需下载。
 
-> Tailwind Traders 和本试点方案均为虚构，仅供培训使用。请勿粘贴真实产线、供应商或财务信息。参见[电子制造业场景](../../zh-cn/index.md)。
+> Tailwind Traders 和本试点方案均为虚构，仅供培训使用。请勿粘贴真实产线、供应商或财务信息。参见[电子制造业场景](../../zh-cn/)。
 
 ## 开始前准备
 

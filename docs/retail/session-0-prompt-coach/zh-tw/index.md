@@ -6,15 +6,15 @@ lang: zh-Hant
 
 # Session 0 - Prompt Coach（繁體中文）
 
-[English](../en/index.md) \| **繁體中文** \| [简体中文](../zh-cn/index.md)
+[English](../en/) \| **繁體中文** \| [简体中文](../zh-cn/)
 
-[← 返回 Retail Labs](../../zh-tw/index.md)
+[← 返回 Retail Labs](../../zh-tw/)
 
 ## 關於本實驗
 
 用 **Prompt Coach** 把模糊的需求寫清楚，再到 **Copilot Chat** 測試修改前後的提示詞。接著練習改寫另外兩個提示詞，不必執行。Prompt Coach 會協助你寫提示詞，不會代你分析紀錄。**預估時間：20–30 分鐘。**
 
-> Tailwind Traders 是虛構的健康與美容零售商。下方紀錄為虛構內容，僅供培訓使用。請參閱[公司簡介](../../zh-tw/index.md)。
+> Tailwind Traders 是虛構的健康與美容零售商。下方紀錄為虛構內容，僅供培訓使用。請參閱[公司簡介](../../zh-tw/)。
 
 ## 開始前準備
 

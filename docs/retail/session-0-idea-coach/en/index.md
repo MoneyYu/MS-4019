@@ -6,15 +6,15 @@ lang: en
 
 # Session 0 - Idea Coach (English)
 
-**English** \| [繁體中文](../zh-tw/index.md) \| [简体中文](../zh-cn/index.md)
+**English** \| [繁體中文](../zh-tw/) \| [简体中文](../zh-cn/)
 
-[← Back to Retail Labs](../../index.md)
+[← Back to Retail Labs](../../)
 
 ## About this lab
 
 Use **Idea Coach** to challenge a promotion idea, anticipate objections, and explain the same proposal to two different audiences. **Estimated time: 20–25 minutes.**
 
-> Tailwind Traders is a fictional health and beauty retailer. The proposal and all business details are fictional and for training only. See the [company introduction](../../index.md).
+> Tailwind Traders is a fictional health and beauty retailer. The proposal and all business details are fictional and for training only. See the [company introduction](../../).
 
 ## Before you start
 
