@@ -1,10 +1,12 @@
 ---
+layout: default
 title: Session 2 - Mega Sale Assistant
+lang: en
 ---
 
 # Session 2 - Mega Sale Assistant
 
-[← Back to home](../index.md)
+[← Back to home](../)
 
 In this lab, you create a process-driven assistant that answers sale questions and captures store issues in a structured flow.
 
@@ -16,5 +18,5 @@ In this lab, you create a process-driven assistant that answers sale questions a
 
 ## Language
 
-| [English](en/index.md) | [简体中文](zh-cn/index.md) | [繁體中文](zh-tw/index.md) |
+| [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |
 |---|---|---|

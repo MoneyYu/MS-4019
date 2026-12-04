@@ -1,17 +1,20 @@
 ---
 layout: default
 title: Session 1 - Ask HR (English)
+lang: en
 ---
 
 # Session 1 - Ask HR (English)
 
-[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
+[English](../en/) \| [繁體中文](../zh-tw/) \| [简体中文](../zh-cn/)
+
+[← Back to Electronics Manufacturing Labs](../../)
 
 ## About this lab
 
 You're working at **Tailwind Traders**, a fictional global electronics manufacturing and EMS-ODM company.
 
-> Tailwind Traders is fictitious. Read the [electronics manufacturing scenario](../../index.md).
+> Tailwind Traders is fictitious. Read the [electronics manufacturing scenario](../../).
 
 You first create **Ask HR** in Agent Builder to answer leave, shift and employee-benefit questions from a policy guide. You then add a reusable **skill** that pre-checks a leave request and drafts a manager message in a fixed format.
 

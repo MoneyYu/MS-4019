@@ -1,18 +1,21 @@
 ---
 layout: default
 title: Session 2 - Ask HR（简体中文）
+lang: zh-Hans
 ---
 
 # Session 2 - Ask HR（简体中文）
 
-[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
+[English](../en/) \| [繁體中文](../zh-tw/) \| **简体中文**
+
+[← 返回 Retail Labs](../../zh-cn/)
 
 
 ## 关于本实验
 
 你将在 **Tailwind Traders**（一家模拟的健康与美容零售商）中完成本实验。
 
-> Tailwind Traders 是虚构公司。请先阅读[公司简介](../../index.md)。
+> Tailwind Traders 是虚构公司。请先阅读[公司简介](../../zh-cn/)。
 
 在 Session 1 中，Ask HR 已经能回答政策问题并草拟请假申请。  
 本实验会把同一用例迁移到 **Copilot Studio**，并加入引导式 **Leave pre-check** 流程。

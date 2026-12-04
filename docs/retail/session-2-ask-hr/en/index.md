@@ -1,18 +1,21 @@
 ---
 layout: default
 title: Session 2 - Ask HR (English)
+lang: en
 ---
 
 # Session 2 - Ask HR (English)
 
-[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
+[English](../en/) \| [繁體中文](../zh-tw/) \| [简体中文](../zh-cn/)
+
+[← Back to Retail Labs](../../)
 
 
 ## About this lab
 
 You're working at **Tailwind Traders**, a simulated health and beauty retailer.
 
-> Tailwind Traders is a fictitious company. Read the [company introduction](../../index.md).
+> Tailwind Traders is a fictitious company. Read the [company introduction](../../).
 
 In Session 1, Ask HR answered policy questions and drafted leave requests.  
 In this lab, you move the same use case into **Copilot Studio** and add a guided **Leave pre-check** process.

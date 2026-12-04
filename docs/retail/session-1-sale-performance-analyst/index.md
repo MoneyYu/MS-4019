@@ -1,10 +1,12 @@
 ---
+layout: default
 title: Session 1 - Sale Performance Analyst
+lang: en
 ---
 
 # Session 1 - Sale Performance Analyst
 
-[← Back to home](../index.md)
+[← Back to home](../)
 
 In this lab, you create an analysis-focused agent for Mega Sale data and extend it with a flash-report skill.
 
@@ -16,5 +18,5 @@ In this lab, you create an analysis-focused agent for Mega Sale data and extend 
 
 ## Language
 
-| [English](en/index.md) | [简体中文](zh-cn/index.md) | [繁體中文](zh-tw/index.md) |
+| [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |
 |---|---|---|

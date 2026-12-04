@@ -1,18 +1,21 @@
 ---
 layout: default
 title: Session 1 - Sale Performance Analyst (English)
+lang: en
 ---
 
 # Session 1 - Sale Performance Analyst (English)
 
-[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
+[English](../en/) \| [繁體中文](../zh-tw/) \| [简体中文](../zh-cn/)
+
+[← Back to Retail Labs](../../)
 
 
 ## About this lab
 
 You're working at **Tailwind Traders**, a simulated health and beauty retailer.
 
-> Tailwind Traders is a fictitious company. Read the [company introduction](../../index.md).
+> Tailwind Traders is a fictitious company. Read the [company introduction](../../).
 
 In this lab, you analyze the same sales file in three rounds:
 

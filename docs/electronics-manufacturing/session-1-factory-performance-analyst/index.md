@@ -1,10 +1,12 @@
 ---
+layout: default
 title: Session 1 - Factory Performance Analyst
+lang: en
 ---
 
 # Session 1 - Factory Performance Analyst
 
-[← Back to Electronics Manufacturing home](../index.md)
+[← Back to Electronics Manufacturing home](../)
 
 Analyze the same 2,800-row production workbook three ways: with the built-in Analyst, with a custom Factory Performance Analyst, and with a fixed-format daily production flash-report skill.
 
@@ -17,5 +19,5 @@ Analyze the same 2,800-row production workbook three ways: with the built-in Ana
 
 ## Language
 
-| [English](en/index.md) | [简体中文](zh-cn/index.md) | [繁體中文](zh-tw/index.md) |
+| [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |
 |---|---|---|
