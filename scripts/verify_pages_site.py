@@ -22,9 +22,10 @@ EXPECTED_EXCLUDES = {
 }
 ASSET_SUFFIXES = {".docx", ".pdf", ".xlsx", ".zip"}
 VALID_LANGUAGES = {"en", "zh-Hant", "zh-Hans"}
-EXPECTED_THEME_FILES = {
+EXPECTED_GENERATED_FILES = {
     Path("assets/main.css"),
     Path("assets/minima-social-icons.svg"),
+    Path("feed.xml"),
 }
 
 
@@ -483,7 +484,7 @@ def verify_rendered_site(
         expected_pages
         | expected_assets
         | {Path("assets/site.css")}
-        | EXPECTED_THEME_FILES
+        | EXPECTED_GENERATED_FILES
     )
     rendered_files = {
         path.relative_to(site_dir)
