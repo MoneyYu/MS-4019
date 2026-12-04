@@ -349,6 +349,18 @@ def validate_unjoined_reference(
     if error:
         return error
     assert raw_path is not None
+
+    for raw_segment in raw_parts.path.replace("\\", "/").split("/"):
+        if not raw_segment or raw_segment in {".", ".."}:
+            continue
+        decoded_segment, segment_error = decode_url_component(
+            raw_segment, "URL path segment"
+        )
+        if segment_error:
+            return segment_error
+        if decoded_segment in {".", ".."}:
+            return "URL path contains an encoded dot segment"
+
     raw_path = raw_path.replace("\\", "/")
     if any(ord(character) < 32 or ord(character) == 127 for character in raw_path):
         return "URL path contains a control character"
