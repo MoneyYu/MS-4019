@@ -1,11 +1,14 @@
 ---
 layout: default
 title: Session 1 - Factory Performance Analyst（简体中文）
+lang: zh-Hans
 ---
 
 # Session 1 - Factory Performance Analyst（简体中文）
 
-[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
+[English](../en/) \| [繁體中文](../zh-tw/) \| **简体中文**
+
+[← 返回电子制造业 Labs](../../zh-cn/)
 
 ## 关于本实验
 

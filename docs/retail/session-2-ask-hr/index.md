@@ -1,10 +1,12 @@
 ---
+layout: default
 title: Session 2 - Ask HR
+lang: en
 ---
 
 # Session 2 - Ask HR
 
-[← Back to home](../index.md)
+[← Back to home](../)
 
 In this lab, you design a guided process that collects leave details, checks policy rules, and produces a consistent pre-check outcome.
 
@@ -16,5 +18,5 @@ In this lab, you design a guided process that collects leave details, checks pol
 
 ## Language
 
-| [English](en/index.md) | [简体中文](zh-cn/index.md) | [繁體中文](zh-tw/index.md) |
+| [English](en/) | [简体中文](zh-cn/) | [繁體中文](zh-tw/) |
 |---|---|---|

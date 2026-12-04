@@ -1,11 +1,14 @@
 ---
 layout: default
 title: Session 1 - Factory Performance Analyst (English)
+lang: en
 ---
 
 # Session 1 - Factory Performance Analyst (English)
 
-[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
+[English](../en/) \| [繁體中文](../zh-tw/) \| [简体中文](../zh-cn/)
+
+[← Back to Electronics Manufacturing Labs](../../)
 
 ## About this lab
 

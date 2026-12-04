@@ -1,18 +1,21 @@
 ---
 layout: default
 title: Session 1 - Ask HR (English)
+lang: en
 ---
 
 # Session 1 - Ask HR (English)
 
-[English](../en/index.md) | [繁體中文](../zh-tw/index.md) | [简体中文](../zh-cn/index.md)
+[English](../en/) \| [繁體中文](../zh-tw/) \| [简体中文](../zh-cn/)
+
+[← Back to Retail Labs](../../)
 
 
 ## About this lab
 
 You're working at **Tailwind Traders**, a simulated health and beauty retailer.
 
-> Tailwind Traders is a fictitious company. Read the [company introduction](../../index.md).
+> Tailwind Traders is a fictitious company. Read the [company introduction](../../).
 
 In this lab, you build **Ask HR**, an agent that answers employees' leave and benefits questions, by describing it in plain language. Then you give it a new ability with a **skill**: drafting a leave request that's checked against the rules.
 
