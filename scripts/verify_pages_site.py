@@ -25,6 +25,7 @@ VALID_LANGUAGES = {"en", "zh-Hant", "zh-Hans"}
 EXPECTED_GENERATED_FILES = {
     Path("assets/main.css"),
     Path("assets/minima-social-icons.svg"),
+    Path("assets/favicon.svg"),
     Path("feed.xml"),
 }
 
